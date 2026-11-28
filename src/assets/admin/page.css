@@ -579,6 +579,10 @@ html { scroll-behavior: auto; }
 .paperx .lrow { display: grid; grid-template-columns: 345px 26px minmax(0, 1fr); align-items: center; gap: 10px; min-height: 30px; font-size: 13.5px; }
 .paperx .lrow b { text-align: right; font-variant-numeric: tabular-nums; }
 .paperx .ltwrap { container-type: inline-size; margin: 2px 0 10px; }
+.paperx #all-grp:not(:has(.seg)) { display: none; }
+.paperx #all-key .ksyms > .seg { margin-left: 6px; display: inline-flex; width: auto; align-self: center; }
+.paperx #all-key .ksyms > .seg button { padding: 2px 9px; font-size: 12px; line-height: 16px; border-top: 0; margin: 0; }
+.paperx #all-key .ksyms > .seg button:first-child { border-left: 0; }
 .paperx .ltseg { display: inline-flex; flex-wrap: nowrap; max-width: 100%; }
 .paperx .ltseg button { flex: none; padding: 3px 9px; font-size: 12.5px; line-height: 16px; }
 @container (max-width: 540px) {

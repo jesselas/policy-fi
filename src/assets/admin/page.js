@@ -597,6 +597,7 @@ window.Kit = (function () {
   const FOLD = 50;
   const TYPE_S = { PCT: "Proxy or community", MT: "Means-tested", CAT: "Categorical", INK: "In-kind", PW: "Public works" };
   function layout() {
+    if ($("#all").open && $("#all-key").childElementCount) placeAll();
     const ph = phone(), wide = window.innerWidth >= 1100, work = $(".work"), panel = $(".work > .panel"), side = $(".side");
     reserve("#be-text", BE_TEXT); { const e = $("#u-note"), was = e.textContent, need = (l) => d3.max(U_NOTE[l], (t) => { e.textContent = t; return Math.ceil(e.getBoundingClientRect().width); }); e.style.minWidth = ""; const w0 = need(0); L.un = 0; e.style.minWidth = w0 + "px"; if ($("#umeter").parentNode.clientWidth < 180) { e.style.minWidth = ""; L.un = 1; e.style.minWidth = need(1) + "px"; } e.textContent = was; } reserve("#lower", [lowerText(false), lowerText(true)]); reserve("#r-sub", ["= 100¢ −\u00a088¢\u00a0administration −\u00a088¢\u00a0to people who aren’t poor −\u00a088¢\u00a0spillover above the line", "= 100¢ −\u00a00¢\u00a0administration −\u00a0100¢\u00a0to people who aren’t poor −\u00a00¢\u00a0spillover above the line"]);
     { const t = $("#n-text"), f = t.parentNode, was = $("#n-set").textContent; f.style.minHeight = ""; $("#n-set").textContent = SETTINGS; const h = t.offsetHeight; $("#n-set").textContent = was; f.style.minHeight = h + "px"; centreNum(); }
@@ -1015,13 +1016,22 @@ window.Kit = (function () {
     }
     return { build, close, sync: () => { if (open) sync(); } };
   })();
+  const ALLT = ["Estimated and break-even administrative cost shares", "Estimated and break-even admin cost shares"];
+  function placeAll() {
+    const seg = $('.seg[data-key="grp"]'), to = matchMedia("(min-width: 561px)").matches ? $("#all-key .ksyms") : $("#all-grp");
+    if (seg.parentNode !== to) to.append(seg);
+    const h = $("#all-title"); if (!h.clientWidth) return; h.style.whiteSpace = "nowrap";
+    const fits = (t) => { h.textContent = t; return h.scrollWidth <= h.clientWidth; };
+    if (fits(ALLT[0]) || !fits(ALLT[1])) h.textContent = ALLT[0];
+    h.style.whiteSpace = "";
+  }
   function drawAll() {
     const box = $("#all-list"), lo = -0.05, hi = 0.8, pos = (v) => 100 * (Math.max(lo, Math.min(hi, v)) - lo) / (hi - lo);
     if (!box.dataset.done) box.addEventListener("click", (e) => { const b = e.target.closest("button.prow"); if (!b) return; choose(b.dataset.id); Kit.backToMain(); });
     if (box.dataset.done !== S.grp) {
       const byC = S.grp === "country", order = byC ? CTRY : DATA.types.map((q) => q.id);
+      if (!box.dataset.done) $("#all-key").innerHTML = `<span class="kmarks">${markKey(undefined, MORE_LONG)}</span><span class="kbr" aria-hidden="true"></span><span class="ksyms"><span><i class="tri"></i>Estimated share</span><span><i class="dia"></i>Break-even share</span></span>`;
       box.dataset.done = S.grp; Kit.setText($("#all-by"), byC ? "country" : "type"); box.classList.toggle("byc", byC);
-      $("#all-key").innerHTML = `<span class="kmarks">${markKey(undefined, MORE_LONG)}</span><span class="kbr" aria-hidden="true"></span><span class="ksyms"><span><i class="tri"></i>Estimated share</span><span><i class="dia"></i>Break-even share</span></span>`;
       const tick = [0, 0.2, 0.4, 0.6, 0.8], axis = `<div class="prow paxis" aria-hidden="true"><span></span><span></span><span class="pl">${tick.map((t) => `<i class="${t === 0.2 || t === 0.6 ? "mid" : ""}" style="left:${pos(t)}%">${Math.round(100 * t)}%</i>`).join("")}</span></div>`;
       const grid = tick.map((t) => `<u style="left:${pos(t)}%"></u>`).join("");
       box.innerHTML = ALLCOLS[S.grp].map((col) => `<div class="pcol">${col.map((t) => `<section class="psec" style="order:${order.indexOf(t)}"><h4>${byC ? t : TYPE[t]}</h4>${axis}${ALLRANK.get(t).map((p) => {
@@ -1029,6 +1039,7 @@ window.Kit = (function () {
         return `<button class="prow" type="button" data-id="${p.id}" data-tip="${`<b>${withCountry(p, p.name)}</b><br>${TYPE[p.type]}${tipTable([["var(--c2-edge)", "Estimated share", p.printed.a + "%"]].concat(p.as === null ? [] : [["var(--ink)", "Break-even share", p.printed.as + "%"]]))}${p.as === null ? "No break-even share. The programme reaches no poor people in the data." : ""}`.replace(/"/g, "&quot;")}"><span class="mkbox">${mkOf(p)}</span><span class="nm">${p.base}<small><span class="lg">, </span>${byC ? TYPE_S[p.type] : p.country}</small></span><span class="pl">${grid}${s === null ? "" : `<b class="ln" style="left:${Math.min(sx, ax)}%;width:${Math.abs(sx - ax)}%"></b>`}${s === null ? "" : clip ? `<i class="clip" style="left:0"></i>` : `<i class="dia" style="left:${sx}%"></i>`}<i class="tri" style="left:${ax}%"></i></span><span class="sr-only">, estimated share ${p.printed.a}%, ${starWords(p)}, ${WORD[verdict(p)]}</span></button>`; }).join("")}</section>`).join("")}</div>`).join("");
     }
     $$("button.prow", box).forEach((b) => b.classList.toggle("own", b.dataset.id === S.p));
+    placeAll();
     keyArrow($("#all .fig"), $("#all-key .kmarks"), $("#all-list .prow:not(.paxis) svg.mk"));
   }
   const MARK = { "✓": "more", "≈": "unclear", "✗": "less" };
