@@ -525,7 +525,7 @@ window.Kit = (function () {
   "use strict";
   const { $, $$, el, dur, setText, setHTML, setRoll, term, tipTable, hatch, size, tbl } = Kit;
   const P = DATA.programmes, byId = new Map(P.map((p) => [p.id, p])), C = DATA.checks, DF = DATA.diff;
-  const S = { p: DATA.meta.default, a: null, au: null, cmp: true, col: "none", lt: "all" };
+  const S = { p: DATA.meta.default, a: null, au: null, cmp: true, col: "none", lt: "all", grp: "type" };
   const cur = () => byId.get(S.p), phone = () => window.innerWidth <= 560;
   const REGION = { SSA: "Sub-Saharan Africa", EG: "Egypt", LA: "Latin America" };
   const TYPE = Object.fromEntries(DATA.types.map((t) => [t.id, t.name]));
@@ -853,7 +853,11 @@ window.Kit = (function () {
   }
   const MORD = (p) => ({ more: 0, unclear: passes(p) ? 1 : 2, less: 3 })[verdict(p)];
   const RANK = new Map(DATA.types.map((t) => [t.id, P.filter((p) => p.type === t.id).sort((a, b) => MORD(a) - MORD(b) || ((1 - b.a) * b.PRE0) / b.PRE0_u - ((1 - a.a) * a.PRE0) / a.PRE0_u || a.order - b.order)]));
-  const ALLRANK = new Map(DATA.types.map((t) => [t.id, RANK.get(t.id).slice().sort((a, b) => MORD(a) - MORD(b) || (star(b) ?? -Infinity) - (star(a) ?? -Infinity) || a.order - b.order)]));
+  const BYSTAR = (a, b) => MORD(a) - MORD(b) || (star(b) ?? -Infinity) - (star(a) ?? -Infinity) || a.order - b.order;
+  const ALLRANK = new Map(DATA.types.map((t) => [t.id, RANK.get(t.id).slice().sort(BYSTAR)]));
+  const CTRY = [...new Set(P.slice().sort((a, b) => a.order - b.order).map((p) => p.country))];
+  CTRY.forEach((c) => ALLRANK.set(c, P.filter((p) => p.country === c).sort(BYSTAR)));
+  const ALLCOLS = { type: [["PCT", "MT", "PW"], ["CAT", "INK"]], country: (() => { const h = (l) => l.reduce((s, c) => s + 50 + 22 * ALLRANK.get(c).length, 0); let k = 1; for (let i = 1; i < CTRY.length; i++) if (Math.max(h(CTRY.slice(0, i)), h(CTRY.slice(i))) < Math.max(h(CTRY.slice(0, k)), h(CTRY.slice(k)))) k = i; return [CTRY.slice(0, k), CTRY.slice(k)]; })() };
   let DT = null;
   function drawDots(R) {
     const svg = $("#dots"), H = Math.round(5 * L.dotRow), W = size(svg, H), g = d3.select(svg), two = L.two, fs = W < 340 ? 11.5 : 12;
@@ -1013,15 +1017,16 @@ window.Kit = (function () {
   })();
   function drawAll() {
     const box = $("#all-list"), lo = -0.05, hi = 0.8, pos = (v) => 100 * (Math.max(lo, Math.min(hi, v)) - lo) / (hi - lo);
-    if (!box.dataset.done) {
-      box.dataset.done = 1;
+    if (!box.dataset.done) box.addEventListener("click", (e) => { const b = e.target.closest("button.prow"); if (!b) return; choose(b.dataset.id); Kit.backToMain(); });
+    if (box.dataset.done !== S.grp) {
+      const byC = S.grp === "country", order = byC ? CTRY : DATA.types.map((q) => q.id);
+      box.dataset.done = S.grp; Kit.setText($("#all-by"), byC ? "country" : "type"); box.classList.toggle("byc", byC);
       $("#all-key").innerHTML = `<span class="kmarks">${markKey(undefined, MORE_LONG)}</span><span class="kbr" aria-hidden="true"></span><span class="ksyms"><span><i class="tri"></i>Estimated share</span><span><i class="dia"></i>Break-even share</span></span>`;
       const tick = [0, 0.2, 0.4, 0.6, 0.8], axis = `<div class="prow paxis" aria-hidden="true"><span></span><span></span><span class="pl">${tick.map((t) => `<i class="${t === 0.2 || t === 0.6 ? "mid" : ""}" style="left:${pos(t)}%">${Math.round(100 * t)}%</i>`).join("")}</span></div>`;
       const grid = tick.map((t) => `<u style="left:${pos(t)}%"></u>`).join("");
-      box.innerHTML = [["PCT", "MT", "PW"], ["CAT", "INK"]].map((col) => `<div class="pcol">${col.map((t) => `<section class="psec" style="order:${DATA.types.findIndex((q) => q.id === t)}"><h4>${TYPE[t]}</h4>${axis}${ALLRANK.get(t).map((p) => {
+      box.innerHTML = ALLCOLS[S.grp].map((col) => `<div class="pcol">${col.map((t) => `<section class="psec" style="order:${order.indexOf(t)}"><h4>${byC ? t : TYPE[t]}</h4>${axis}${ALLRANK.get(t).map((p) => {
         const s = star(p), clip = s === null || s < lo, sx = clip ? 0 : pos(s), ax = pos(p.a);
-        return `<button class="prow" type="button" data-id="${p.id}" data-tip="${`<b>${withCountry(p, p.name)}</b>${tipTable([["var(--c2-edge)", "Estimated share", p.printed.a + "%"]].concat(p.as === null ? [] : [["var(--ink)", "Break-even share", p.printed.as + "%"]]))}${p.as === null ? "No break-even share. The programme reaches no poor people in the data." : ""}`.replace(/"/g, "&quot;")}"><span class="mkbox">${mkOf(p)}</span><span class="nm">${p.base}<small><span class="lg">, </span>${p.country}</small></span><span class="pl">${grid}${s === null ? "" : `<b class="ln" style="left:${Math.min(sx, ax)}%;width:${Math.abs(sx - ax)}%"></b>`}${s === null ? "" : clip ? `<i class="clip" style="left:0"></i>` : `<i class="dia" style="left:${sx}%"></i>`}<i class="tri" style="left:${ax}%"></i></span><span class="sr-only">, estimated share ${p.printed.a}%, ${starWords(p)}, ${WORD[verdict(p)]}</span></button>`; }).join("")}</section>`).join("")}</div>`).join("");
-      box.addEventListener("click", (e) => { const b = e.target.closest("button.prow"); if (!b) return; choose(b.dataset.id); Kit.backToMain(); });
+        return `<button class="prow" type="button" data-id="${p.id}" data-tip="${`<b>${withCountry(p, p.name)}</b><br>${TYPE[p.type]}${tipTable([["var(--c2-edge)", "Estimated share", p.printed.a + "%"]].concat(p.as === null ? [] : [["var(--ink)", "Break-even share", p.printed.as + "%"]]))}${p.as === null ? "No break-even share. The programme reaches no poor people in the data." : ""}`.replace(/"/g, "&quot;")}"><span class="mkbox">${mkOf(p)}</span><span class="nm">${p.base}<small><span class="lg">, </span>${byC ? TYPE_S[p.type] : p.country}</small></span><span class="pl">${grid}${s === null ? "" : `<b class="ln" style="left:${Math.min(sx, ax)}%;width:${Math.abs(sx - ax)}%"></b>`}${s === null ? "" : clip ? `<i class="clip" style="left:0"></i>` : `<i class="dia" style="left:${sx}%"></i>`}<i class="tri" style="left:${ax}%"></i></span><span class="sr-only">, estimated share ${p.printed.a}%, ${starWords(p)}, ${WORD[verdict(p)]}</span></button>`; }).join("")}</section>`).join("")}</div>`).join("");
     }
     $$("button.prow", box).forEach((b) => b.classList.toggle("own", b.dataset.id === S.p));
     keyArrow($("#all .fig"), $("#all-key .kmarks"), $("#all-list .prow:not(.paxis) svg.mk"));
