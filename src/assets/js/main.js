@@ -242,6 +242,17 @@ function initPubToggles() {
       }
     });
   });
+
+  /* A link to an entry with an id (/southmod/#southmod-skill) opens it and starts the page there */
+  const openFromHash = () => {
+    const entry = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (!entry || !entry.classList.contains('pub-entry')) return;
+    const toggle = entry.querySelector('.pub-toggle');
+    if (toggle && toggle.getAttribute('aria-expanded') !== 'true') toggle.click();
+    entry.scrollIntoView({ block: 'start' });
+  };
+  if (location.hash) openFromHash();
+  window.addEventListener('hashchange', openFromHash);
 }
 
 /* --- Recent Research cards: make the whole card a click target --- */

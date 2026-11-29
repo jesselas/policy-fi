@@ -1028,6 +1028,10 @@ h2.section-label {
   border-bottom: 1px solid var(--border-light);
 }
 
+.pub-entry[id] {
+  scroll-margin-top: 5rem; /* a link to the entry starts it below the sticky header */
+}
+
 .pub-entry:last-child {
   border-bottom: none;
 }
