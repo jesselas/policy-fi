@@ -7781,5 +7781,46 @@
       "cognition"
     ],
     "type": "article"
+  },
+  {
+    "id": "hall-myers-snyderbench-ai-research-taste",
+    "title": "Can AI Out-Research My PhD Advisor? (SnyderBench)",
+    "url": "https://freesystems.substack.com/p/benchmarking-ais-research-taste-in",
+    "author": "Andy Hall, Andy Myers",
+    "date": "2026-11-23",
+    "description": "Hall and Myers introduce SnyderBench. Nineteen OpenAI and Anthropic models write causal research proposals on American politics, which are then compared blind against condensed papers by political economist Jim Snyder. PhD-candidate and AI graders judge each pair on identification and contribution. Since January 2026, most frontier models beat Snyder on research design but rarely on choosing questions, and human graders barely agreed on question quality. Evidence on where AI research 'taste' still falls short.",
+    "shortDescription": "SnyderBench: frontier models now beat a top political economist on research design, but mostly not on picking which questions to study.",
+    "category": "Commentary & Analysis",
+    "tags": [
+      "LLM",
+      "research design",
+      "benchmark",
+      "political economy",
+      "research taste"
+    ],
+    "featured": false,
+    "type": "article",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "barba-sciwrite-manuscript-review-skill",
+    "title": "SciWrite: Manuscript Writing Review (Agent Skill)",
+    "url": "https://github.com/labarba/sciwrite",
+    "author": "Lorena A. Barba",
+    "date": "2026-04",
+    "description": "An open-source Agent Skill (a SKILL.md plus reference files) that has Claude, ChatGPT, Gemini or coding agents such as Codex and Cursor review a manuscript in six passes: clutter, voice and verbs, sentence and paragraph structure, consistent terminology, numbers and citations, and abstract structure. It is built on Kristin Sainani's Stanford Writing in the Sciences course. Findings come back tagged by severity with suggested revisions, and the skill is designed not to change scientific claims. Written for science and engineering papers, but it works on economics drafts too.",
+    "shortDescription": "Free Agent Skill for Claude, ChatGPT, Gemini or Codex that reviews a manuscript's writing in six passes, based on Sainani's Stanford course.",
+    "category": "AI Tools for Research",
+    "tags": [
+      "writing",
+      "agent skills",
+      "Claude",
+      "LLM"
+    ],
+    "featured": false,
+    "type": "tool",
+    "internal": false,
+    "highlight": false
   }
 ]
