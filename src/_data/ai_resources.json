@@ -7822,5 +7822,148 @@
     "type": "tool",
     "internal": false,
     "highlight": false
+  },
+  {
+    "id": "feng-ai-for-economics-economics-of-ai",
+    "title": "AI for Economics and the Economics of AI (Digital Economy and Sustainable Development)",
+    "url": "https://link.springer.com/article/10.1007/s44265-026-00096-7",
+    "author": "Zhigang Feng",
+    "date": "2026-11-27",
+    "description": "An open-access survey covering AI's two roles: a toolkit for economic research (measurement, prediction, identification, computation) and an economic force acting on production, work and growth. It ties them together by treating intelligence as a produced factor. It also proposes a \"Middle-Intelligence Trap\", where unverified model errors re-enter training. Descriptive evidence from 253 US occupations and a stylized model of a verification externality are included.",
+    "shortDescription": "Open-access survey of AI as a research toolkit and as an economic force, proposing a 'Middle-Intelligence Trap' from unverified errors.",
+    "category": "Research Papers",
+    "tags": [
+      "economics",
+      "LLM",
+      "survey",
+      "labor markets",
+      "economics of AI"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "askitas-model-is-part-of-the-method",
+    "title": "The Model Is Part of the Method",
+    "url": "https://www.askitas.com/articles/the-model-is-part-of-the-method/",
+    "author": "Nikos Askitas",
+    "date": "2026-11-30",
+    "description": "An essay on reproducibility when generative AI is used to classify occupations, code interviews or build indicators. The model then becomes part of the computational procedure, so its weights, configuration and outputs need preserving alongside data and code. Commercial models are updated or retired on vendor schedules, which can leave results impossible to re-check. Askitas suggests archivable open-weight models for final analyses, frontier models for exploration, and shared institutional model archives.",
+    "shortDescription": "Askitas on reproducibility when LLMs do measurement: archive the model like data and code, and prefer open weights for final analyses.",
+    "category": "Commentary & Analysis",
+    "tags": [
+      "reproducibility",
+      "LLM",
+      "research methods",
+      "open-weight models"
+    ],
+    "featured": false,
+    "type": "article",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "askitas-changing-economics-scientific-production",
+    "title": "The Changing Economics of Scientific Production",
+    "url": "https://www.askitas.com/articles/the-changing-economics-of-scientific-production/",
+    "author": "Nikos Askitas",
+    "date": "2026-11-30",
+    "description": "An essay arguing that AI's main effect on science is to change what research is feasible and who can do it, more than to speed up existing work. Cheaper software development lets researchers build their own tools, and cheaper processing makes large qualitative analyses practical. The essay warns that flawed code and invalid measurements can now spread at scale. It calls on institutions to respond with proportionate validation, secure infrastructure and specialist expertise.",
+    "shortDescription": "Askitas on how AI redistributes research capabilities, from DIY scientific software to large-scale qualitative analysis, and the risks.",
+    "category": "Commentary & Analysis",
+    "tags": [
+      "research production",
+      "LLM",
+      "qualitative data",
+      "research software"
+    ],
+    "featured": false,
+    "type": "article",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "garicano-li-wu-messy-jobs",
+    "title": "Messy Jobs: The Work That AI Cannot Reach",
+    "url": "https://messyjobs.ai",
+    "author": "Luis Garicano, Jin Li, Yanhui Wu",
+    "date": "2026-06",
+    "description": "A book by economists Luis Garicano (LSE) and Jin Li and Yanhui Wu (HKU) arguing that fears of mass AI job loss misread how work is organized. Jobs are bundles of tasks on a spectrum of \"messiness\". AI readily takes over well-defined tasks but struggles where judgment, coordination, accountability, tacit knowledge and relationships are tightly bundled. The book's 12 chapters cover the messy-jobs spectrum, the political and relational sources of human value, and how organizations should redesign hiring, monitoring and training.",
+    "shortDescription": "Garicano, Li and Wu's book on why AI automates well-defined tasks but struggles with 'messy' bundled work, and what that means for jobs.",
+    "category": "Commentary & Analysis",
+    "tags": [
+      "economics of AI",
+      "labor markets",
+      "organizations",
+      "book"
+    ],
+    "featured": false,
+    "type": "other",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "batistoni-duch-synthetic-participants-rcts",
+    "title": "Synthetic Participants for Real Interventions: The Limits of Augmenting Behavioral RCTs with Fine-Tuned LLMs (arXiv)",
+    "url": "https://arxiv.org/abs/2611.38608",
+    "author": "Tommaso Batistoni, Martina Beretta, Raymond Low, Ariele Niccoli, Raymond Duch",
+    "date": "2026-11-28",
+    "description": "A pre-registered test of whether LLMs can anticipate or sharpen field-experiment results. It uses two COVID-19 vaccination RCTs, in Ghana and Sweden, with GPT-4o and four open-weight models, used as released or fine-tuned on related trials, a pilot sample, or both. Off-the-shelf models misestimate vaccination rates by up to 75 points. Pilot-tuned models match outcome rates, but their treatment effects track the pilot and do no better than forecasts that use no model. Replication package included.",
+    "shortDescription": "Fine-tuned LLMs as synthetic RCT participants: they can match outcome levels but fail to recover treatment effects in two vaccination trials.",
+    "category": "Research Papers",
+    "tags": [
+      "synthetic participants",
+      "RCTs",
+      "LLM",
+      "experiments",
+      "fine-tuning"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "galor-third-great-transition-ai",
+    "title": "The Third Great Transition: From Human-Bound to Autonomous AI-Driven Innovation (NBER)",
+    "url": "https://www.nber.org/papers/w36083",
+    "author": "Oded Galor",
+    "date": "2026-11-30",
+    "description": "A growth-theory paper asking why AI has not yet accelerated aggregate productivity growth. Galor argues that a seemingly stable balanced-growth regime can hide a coming phase transition. While AI capability approaches a cognitive threshold for autonomous innovation, productivity growth can look steady. Once the threshold is crossed, recursive AI improvement pushes the economy to a much higher growth path or to perpetually accelerating growth.",
+    "shortDescription": "Galor's unified-growth take on AI: stable productivity growth may mask a coming phase transition to autonomous AI-driven innovation.",
+    "category": "Research Papers",
+    "tags": [
+      "economics of AI",
+      "growth theory",
+      "innovation",
+      "productivity"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "gorodnichenko-heil-what-would-jeeves-do",
+    "title": "What Would Jeeves Do? Inflation Expectations, AI Advice, and Household Spending (NBER)",
+    "url": "https://www.nber.org/papers/w36084",
+    "author": "Yuriy Gorodnichenko, Philipp Heil",
+    "date": "2026-11-30",
+    "description": "A large survey RCT on how households use generative AI for macroeconomic information and advice. It randomizes both inflation expectations and access to a conversation with an AI assistant. Respondents mostly ask about household budgets, and the AI generally recommends cutting spending. That advice changes how expectations pass through to planned and actual spending. Uncertainty, inflation narratives and understanding of economic concepts stay largely unchanged.",
+    "shortDescription": "Survey RCT: chatting with an AI assistant changes how households' inflation expectations pass through to spending, not their beliefs.",
+    "category": "Research Papers",
+    "tags": [
+      "inflation expectations",
+      "households",
+      "generative AI",
+      "RCT",
+      "macroeconomics"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
   }
 ]
