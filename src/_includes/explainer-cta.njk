@@ -1,0 +1,23 @@
+{#- Link to a paper's interactive explainer page (e.g. /vat/), shared by the home
+    feature card, /research/ cards and /southmod/. Set `ex` ({url, label, text})
+    and optionally `exClass` before including. The glyph is a small supply chain
+    in the explainer's own colours: blue formal VAT, plum border VAT, amber
+    upstream VAT, dashed boxes for unregistered firms and informal outlets. -#}
+<a class="explainer-cta {{ exClass or '' }}" href="{{ ex.url }}" onclick="event.stopPropagation()">
+  <svg class="explainer-cta-glyph" viewBox="0 0 140 70" aria-hidden="true" focusable="false">
+    <path class="g-plum" d="M44 1 C44 30 46 56 58 56 M82 56 C96 56 96 55 110 55"/>
+    <path class="g-amber" d="M30 24 C46 24 44 47 58 47 M82 47 C96 47 96 47 110 47"/>
+    <path class="g-blue" d="M30 16 L58 16 M82 16 L110 16"/>
+    <rect class="g-reg" x="6.5" y="6.5" width="23.5" height="20" rx="2"/>
+    <rect class="g-unreg" x="6.5" y="36.5" width="23.5" height="27" rx="2"/>
+    <rect class="g-reg" x="58.5" y="6.5" width="23.5" height="20" rx="2"/>
+    <rect class="g-unreg" x="58.5" y="36.5" width="23.5" height="27" rx="2"/>
+    <rect class="g-formal" x="110.5" y="6.5" width="23.5" height="20" rx="2"/>
+    <rect class="g-unreg" x="110.5" y="36.5" width="23.5" height="27" rx="2"/>
+  </svg>
+  <span class="explainer-cta-text">
+    <span class="explainer-cta-label">{{ ex.label or "Interactive explainer" }}</span>
+    {% if ex.text %}<span class="explainer-cta-desc">{{ ex.text }}</span>{% endif %}
+  </span>
+  <span class="explainer-cta-arrow" aria-hidden="true">→</span>
+</a>

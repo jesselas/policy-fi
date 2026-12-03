@@ -1275,6 +1275,185 @@ h2.section-label {
   }
 }
 
+/* --- Recent research: feature card ---
+   An entry with homeFeature fills the left column, spanning the two rows the
+   right-hand cards occupy. Its explainer link sits at the foot of the card
+   (margin-top:auto in a flex column), so it stays at the bottom whatever the
+   height. The right-hand cards stretch to share the feature's height while it
+   is collapsed, and return to their own heights when it is opened. */
+/* Two equal rows while collapsed. Opened, row 1 takes the first card's height and
+   row 2 the rest, so the right-hand cards stay together at the top. */
+.recent-research-grid.has-feature {
+  grid-template-rows: 1fr 1fr;
+}
+.recent-research-grid.has-feature:has(.rr-feature .pub-toggle[aria-expanded="true"]) {
+  grid-template-rows: auto 1fr;
+}
+.recent-research-grid.has-feature .rr-feature {
+  grid-column: 1;
+  grid-row: 1 / span 2;
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  padding: 1.15rem 1.25rem 1.15rem;
+}
+.recent-research-grid.has-feature .recent-research-card:not(.rr-feature) {
+  grid-column: 2;
+  align-self: stretch;
+}
+.recent-research-grid.has-feature:has(.rr-feature .pub-toggle[aria-expanded="true"]) .recent-research-card:not(.rr-feature) {
+  align-self: start;
+}
+.rr-feature .pub-title {
+  font-size: 1.14rem;
+  line-height: 1.3;
+}
+.rr-kicker {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.rr-excerpt {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-top: 0.3rem;
+  font-size: 0.84rem;
+  line-height: 1.55;
+  color: var(--text-secondary);
+}
+.rr-feature .pub-toggle[aria-expanded="true"] .rr-excerpt { display: none; }
+/* The meta line already names the co-author */
+.rr-feature .pub-authors { display: none; }
+.rr-feature .explainer-cta--feature { margin-top: auto; }
+/* Minimum gap above the link when the card is collapsed (details at 0 height) */
+.rr-feature .pub-details { margin-bottom: 0.9rem; }
+
+@media (max-width: 720px) {
+  .recent-research-grid.has-feature,
+  .recent-research-grid.has-feature:has(.rr-feature .pub-toggle[aria-expanded="true"]) {
+    grid-template-rows: none;
+  }
+  .recent-research-grid.has-feature .rr-feature,
+  .recent-research-grid.has-feature .recent-research-card:not(.rr-feature) {
+    grid-column: auto;
+    grid-row: auto;
+  }
+}
+
+/* --- Explainer link (home feature, /research/ cards, /southmod/) ---
+   The glyph uses the explainer page's series colours, so the link previews
+   the page it opens. */
+:root {
+  --vat-formal: #1f5ea8;
+  --vat-formal-soft: #d8e3ef;
+  --vat-plum: #6b3a5b;
+  --vat-amber: #cf870c;
+  --vat-unreg: #a3a49f;
+}
+[data-theme="dark"] {
+  --vat-formal: #5c9ddf;
+  --vat-formal-soft: #1c3350;
+  --vat-plum: #b878a4;
+  --vat-amber: #e5a03a;
+  --vat-unreg: #747a81;
+}
+.explainer-cta {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid var(--accent-pale);
+  border-radius: var(--radius-lg);
+  background: var(--accent-faint);
+  color: var(--text);
+  text-decoration: none;
+  border-bottom-width: 1px;
+  transition: background var(--transition), border-color var(--transition);
+  cursor: pointer;
+}
+.explainer-cta:hover,
+.explainer-cta:focus-visible {
+  background: var(--accent-pale);
+  border-color: var(--accent);
+  text-decoration: none;
+}
+.explainer-cta-glyph {
+  flex: none;
+  width: 6.4rem;
+  height: auto;
+  padding: 0.4rem 0.45rem;
+  border-radius: var(--radius);
+  background: var(--bg-pure);
+  overflow: visible;
+}
+.explainer-cta-glyph rect { fill: var(--bg-pure); stroke-width: 1.2; }
+.explainer-cta-glyph .g-reg { stroke: var(--vat-formal); }
+.explainer-cta-glyph .g-formal { stroke: var(--vat-formal); fill: var(--vat-formal-soft); }
+.explainer-cta-glyph .g-unreg { stroke: var(--vat-unreg); stroke-dasharray: 2.5 2; }
+.explainer-cta-glyph path { fill: none; stroke-linecap: round; }
+.explainer-cta-glyph .g-blue { stroke: var(--vat-formal); stroke-width: 1.4; }
+.explainer-cta-glyph .g-amber { stroke: var(--vat-amber); stroke-width: 3.2; }
+.explainer-cta-glyph .g-plum { stroke: var(--vat-plum); stroke-width: 3.2; }
+.explainer-cta-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-width: 0;
+  flex: 1;
+}
+.explainer-cta-label {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.explainer-cta-desc {
+  font-size: 0.84rem;
+  line-height: 1.45;
+  color: var(--text-secondary);
+}
+.explainer-cta-arrow {
+  flex: none;
+  font-size: 1.05rem;
+  color: var(--accent);
+  transition: transform var(--transition);
+}
+.explainer-cta:hover .explainer-cta-arrow { transform: translateX(3px); }
+
+/* /research/ cards: under the title column, at the card's foot */
+.research-card .explainer-cta--card {
+  margin: 0.7rem 0 0.1rem 1.85rem;
+  padding: 0.55rem 0.8rem;
+}
+.research-card .explainer-cta--card .explainer-cta-glyph { width: 5.2rem; }
+@media (max-width: 640px) {
+  .research-card .explainer-cta--card { margin-left: 0; }
+}
+@media (max-width: 420px) {
+  .explainer-cta-glyph { width: 4.8rem; }
+  .research-card .explainer-cta--card .explainer-cta-glyph { width: 4.4rem; }
+}
+
+/* /southmod/ publication list: inline link */
+.explainer-inline {
+  white-space: nowrap;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.04em;
+  color: var(--accent);
+  background: var(--accent-faint);
+  border: 1px solid var(--accent-pale);
+  border-radius: 999px;
+  padding: 0.05rem 0.5rem;
+  text-decoration: none;
+}
+.explainer-inline:hover { background: var(--accent-pale); border-color: var(--accent); }
+
 /* --- Highlight Tabs --- */
 .highlight-tabs {
   display: flex;

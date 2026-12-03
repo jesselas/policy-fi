@@ -67,6 +67,7 @@ jsonLd:
       </div>
     </div>
   </div>
+  {% if pub.explainer %}{% set ex = pub.explainer %}{% set exClass = "explainer-cta--card" %}{% include "explainer-cta.njk" %}{% endif %}
 </div>
 {% endmacro %}
 

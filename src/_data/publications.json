@@ -398,7 +398,8 @@
     "topics": [
       "Data & methods",
       "Microsim"
-    ]
+    ],
+    "homePreview": false
   },
   {
     "title": "SOUTHMOD Country Report Viet Nam: VNMOD v3.5",
@@ -429,7 +430,8 @@
     "topics": [
       "Data & methods",
       "Microsim"
-    ]
+    ],
+    "homePreview": false
   },
   {
     "title": "Synthetic Data and AI in Microsimulation Models: A Feasibility Study using GHAMOD",
@@ -600,17 +602,22 @@
     "authors": "Rodrigo Chang",
     "year": 2026,
     "type": "Working Paper",
-    "publication": "UNU-WIDER Working Paper Series, 2026 (forthcoming)",
-    "url": "",
-    "abstract": "A forthcoming WIDER working paper on how much VAT informal purchases carry from earlier stages of the supply chain. Linking household surveys and input-output tables to tax-benefit models for Rwanda, Uganda, Mozambique, and Peru, it estimates this upstream tax, shows how it changes the progressivity gain attributed to informal consumption, and simulates how food exemptions can protect informal buyers through their suppliers.",
-    "citation": "Lastunen, J. & Chang, R. Looking Upstream: How Much VAT Do Informal Purchases Carry?, WIDER Working Paper, Helsinki: UNU-WIDER, 2026 (forthcoming).",
+    "publication": "UNU-WIDER Working Paper Series, 2026",
+    "url": "https://doi.org/10.35188/UNU-WIDER/2026/804-3",
+    "abstract": "Value-added tax (VAT) is often viewed as regressive. Recent research challenges this view by emphasizing poorer households’ greater reliance on informal consumption. Informal purchases can still carry VAT collected earlier in the supply chain, which may reach consumers through higher retail prices. We estimate this upstream tax by linking household surveys and input-output tables to tax-benefit models for Rwanda, Uganda, Mozambique, and Peru. In our headline estimates, taxable informal purchases carry 33 to 68 per cent of the VAT on comparable formal purchases. Under full pass-through, including this tax removes 66 to 88 per cent of the progressivity gain attributed to informal purchases. VAT charged at the border alone removes 29 to 46 per cent. In reform simulations, we show that food exemptions protect informal buyers through the supply chain, and revenue forecasts for higher retail formality are overstated when informal sales are assumed to carry no tax.",
+    "citation": "Lastunen, J. & Chang, R. Looking Upstream: How Much VAT Do Informal Purchases Carry?, WIDER Working Paper 2026/129, Helsinki: UNU-WIDER, 2026. https://doi.org/10.35188/UNU-WIDER/2026/804-3",
     "extras": null,
-    "added": "2026-06-08",
+    "added": "2026-12-04",
     "topics": [
       "Microsim",
       "Data & methods"
     ],
-    "homePreview": false
+    "homeFeature": true,
+    "explainer": {
+      "url": "/vat/",
+      "label": "Interactive explainer",
+      "text": "Follow VAT through the supply chain and change the assumptions for Rwanda, Uganda, Mozambique, and Peru."
+    }
   },
   {
     "title": "The Emergence of Tax-benefit Microsimulation Models in the Global South",

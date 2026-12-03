@@ -278,7 +278,8 @@ function initRecentResearchCards() {
 function initRecentResearchEqualHeight() {
   const grid = document.querySelector('.recent-research-grid');
   if (!grid) return;
-  const cards = Array.from(grid.querySelectorAll('.recent-research-card'));
+  // The feature card (left column, two rows tall) is sized by the grid, not padded.
+  const cards = Array.from(grid.querySelectorAll('.recent-research-card:not(.rr-feature)'));
   if (cards.length < 2) return;
 
   const equalize = () => {

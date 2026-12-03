@@ -91,12 +91,15 @@ jsonLd:
 
 <div class="info-section recent-research">
   <h2 class="section-label">Recent research</h2>
-  <div class="recent-research-grid">
+  <div class="recent-research-grid{% if recentResearch[0]._feature %} has-feature{% endif %}">
     {% for pub in recentResearch %}
-    <div class="pub-entry recent-research-card">
+    {#- A feature (homeFeature in publications.json) fills the left column: kicker,
+        abstract preview, the usual details, and its explainer link at the foot. -#}
+    <div class="pub-entry recent-research-card{% if pub._feature %} rr-feature{% endif %}">
       <div class="pub-toggle" aria-expanded="false">
         <span class="pub-toggle-icon"></span>
         <div class="pub-toggle-body">
+          {% if pub._feature %}<span class="rr-kicker">New {{ pub.type | lower }}</span>{% endif %}
           <span class="pub-title">
             {% if pub.url %}<a href="{{ pub.url }}" target="_blank" rel="noopener" onclick="event.stopPropagation()">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}
           </span>
@@ -107,8 +110,10 @@ jsonLd:
               {%- if "Policy Brief" in pub.publication -%}Policy Brief
               {%- elif "Country Report" in pub.title -%}Country Report
               {%- else -%}Report{%- endif -%}
+            {%- elif pub._feature and pub.authors -%}With {{ pub.authors }}
             {%- else -%}{{ pub.type }}{%- endif %} · {{ pub.year }}
           </div>
+          {% if pub._feature and pub.abstract %}<div class="rr-excerpt">{{ pub.abstract }}</div>{% endif %}
         </div>
       </div>
       <div class="pub-details">
@@ -126,6 +131,7 @@ jsonLd:
           </div>
         </div>
       </div>
+      {% if pub._feature and pub.explainer %}{% set ex = pub.explainer %}{% set exClass = "explainer-cta--feature" %}{% include "explainer-cta.njk" %}{% endif %}
     </div>
     {% endfor %}
   </div>
