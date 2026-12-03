@@ -7965,5 +7965,45 @@
     "type": "paper",
     "internal": false,
     "highlight": false
+  },
+  {
+    "id": "eesley-advising-phd-students-ai",
+    "title": "Advising PhD Students When Everyone Uses AI",
+    "url": "https://newsletter.chuckeesley.com/p/advising-phd-students-when-everyone",
+    "author": "Chuck Eesley",
+    "date": "2026-12-01",
+    "description": "A faculty advisor's account of redesigning how he works with doctoral students once AI shapes drafts and emails on both sides. Polished output, he argues, hides where students are stuck. His fixes: shared project repositories that map each table and figure to its script, AI-use disclosure, short thinking memos, verifying every AI-generated citation or number, and AI referee and code reviews. He calls the system an untested pilot and releases a free CC BY research-group kit.",
+    "shortDescription": "Eesley on advising PhD students when AI polishes everything: shared repos, thinking memos, AI-use disclosure and a free research-group kit.",
+    "category": "Commentary & Analysis",
+    "tags": [
+      "PhD advising",
+      "research workflow",
+      "reproducibility",
+      "AI policy"
+    ],
+    "featured": false,
+    "type": "article",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "wadi-ma-decision-models-simulating-respondents",
+    "title": "Training Decision Models for Simulating Human Respondents (arXiv)",
+    "url": "https://arxiv.org/abs/2611.31613",
+    "author": "Davood Wadi, Yu Ma",
+    "date": "2026-11-23",
+    "description": "A paper on silicon sampling arguing that synthetic choice data from off-the-shelf LLMs biases downstream econometric inference, and that proprietary models or more reasoning effort do not reliably fix it. The authors instead train decision models on historical respondent-level choice microdata by conditional maximum likelihood. Trained on two discrete choice experiments, they cut treatment-effect error by 22-89% on four held-out studies in new domains, with a small trained model often beating a much larger off-the-shelf one.",
+    "shortDescription": "Training LLM decision models on past choice microdata cuts treatment-effect error 22-89% when simulating survey and conjoint respondents.",
+    "category": "Research Papers",
+    "tags": [
+      "synthetic respondents",
+      "silicon sampling",
+      "discrete choice",
+      "LLM"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
   }
 ]
