@@ -1806,7 +1806,24 @@ ${tbl(["Sourcing", "Gain removed (%)", "Shortfall (%)"], rows.map(([n, a, b], i)
     return Math.hypot(Math.max(a.left - b.right, b.left - a.right, 0), Math.max(a.top - b.bottom, b.top - a.bottom, 0)) <= 24;
   };
   const kind = (el) => (isText(el) ? "w" : isCtl(el) ? "c" : "m");
-  const within = (el, e, d) => { const r = el.getBoundingClientRect(); return e.clientX >= r.left - d && e.clientX <= r.right + d && e.clientY >= r.top - d && e.clientY <= r.bottom + d; };
+  const STROKE = { el: null, key: "", pts: null, half: 0 };
+  const within = (el, e, d) => {
+    if (el instanceof SVGGeometryElement && !/^(rect|circle|ellipse)$/i.test(el.tagName)) {
+      const m = el.getScreenCTM(); if (!m) return false;
+      const key = [m.a, m.b, m.c, m.d, m.e, m.f].join(",") + "|" + (el.getAttribute("d") || el.getAttribute("points") || [el.getAttribute("x1"), el.getAttribute("y1"), el.getAttribute("x2"), el.getAttribute("y2")].join(","));
+      if (STROKE.el !== el || STROKE.key !== key) {
+        const L = el.getTotalLength(), n = Math.max(8, Math.ceil((L * Math.hypot(m.a, m.b)) / 4)), pts = [];
+        for (let i = 0; i <= n; i++) { const q = el.getPointAtLength((L * i) / n); pts.push([q.x * m.a + q.y * m.c + m.e, q.x * m.b + q.y * m.d + m.f]); }
+        const sw = parseFloat(getComputedStyle(el).strokeWidth) || parseFloat(el.getAttribute("stroke-width")) || 0;
+        Object.assign(STROKE, { el, key, pts, half: (sw * Math.hypot(m.a, m.b)) / 2 });
+      }
+      const lim = STROKE.half + d;
+      if (STROKE.pts.some(([x, y]) => Math.hypot(x - e.clientX, y - e.clientY) <= lim)) return true;
+      if (getComputedStyle(el).fill === "none") return false;
+      return el.isPointInFill(new DOMPoint(e.clientX, e.clientY).matrixTransform(m.inverse()));
+    }
+    const r = el.getBoundingClientRect(); return e.clientX >= r.left - d && e.clientX <= r.right + d && e.clientY >= r.top - d && e.clientY <= r.bottom + d;
+  };
   const isCtl = (el) => !!el.closest("button, summary, a, input, label");
   function openTip(el, x, y) {
     const t = tipEl(), html = el.getAttribute("data-tip");
@@ -1852,7 +1869,8 @@ ${tbl(["Sourcing", "Gain removed (%)", "Shortfall (%)"], rows.map(([n, a, b], i)
       if (e.pointerType !== "mouse" || e.buttons) return;
       if (TIP.pin && TIP.el === TIP.pin) return; // a tooltip opened by a click stays until a click: hovering doesn’t replace it
       let el = markAt(e);
-      if (TIP.el && el !== TIP.el && TIP.el.isConnected && within(TIP.el, e, 4)) el = TIP.el;
+      const direct = el && e.target.closest && e.target.closest("[data-tip]") === el;
+      if (TIP.el && el !== TIP.el && TIP.el.isConnected && !direct && within(TIP.el, e, 4)) el = TIP.el;
       if (TIP.muted && el !== TIP.muted) TIP.muted = null;
       if (el && el === TIP.el) { TIP.leaving = false; clearTimeout(TIP.hideT); clearTimeout(TIP.showT); clearTimeout(TIP.staleT); TIP.staleT = 0; TIP.want = null; return; }
       if (el && el === TIP.muted) return;
