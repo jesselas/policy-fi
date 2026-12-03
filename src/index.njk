@@ -113,7 +113,6 @@ jsonLd:
             {%- elif pub._feature and pub.authors -%}With {{ pub.authors }}
             {%- else -%}{{ pub.type }}{%- endif %} · {{ pub.year }}
           </div>
-          {% if pub._feature and pub.abstract %}<div class="rr-excerpt">{{ pub.abstract }}</div>{% endif %}
         </div>
       </div>
       <div class="pub-details">
