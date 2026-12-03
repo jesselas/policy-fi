@@ -171,7 +171,7 @@ const DATA = {"order":["RW","UG","MZ","PE"],"countries":{"RW":{"code":"RW","name
     if (S.scope === "import") {
       R.ribbons = "border";
       if (S.cls === "formal") {
-        R.KP = sc.impnat.kakwani; R.removed = t5.import_only.removed; R.ci = [t5.import_only.lo, t5.import_only.hi];
+        R.KP = sc.impnat.kakwani; R.removed = t5.import_only.removed; R.ci = [t5.import_only.lo, t5.import_only.hi]; R.ciCalc = true;  // replication output; Table 5 prints no interval for this row
         R.sfP = t5.import_only.shortfall; R.ratesP = sc.impnat.rates;
         uE = c.chain.ubarBE; grad = c.decomp.gradientB;
       } else {
@@ -984,7 +984,7 @@ const DATA = {"order":["RW","UG","MZ","PE"],"countries":{"RW":{"code":"RW","name
       const acc = (lam * uE) / (sEF + (1 - sEF) * lam * uE);
       pm += `<p>Accounting factor <b>${f2(acc)}</b> × gradient factor <b>${f2(R.fac.grad)}</b> (${citeRemoved(R) === "Paper, Table 4" ? "Paper, Table 4" : "authors’ calculations"})</p>`;
     }
-    if (R.ci && !R.noGain && S.scope !== "formal") pm += `<p>95% interval: ${f1(R.ci[0])} to ${f1(R.ci[1])}%</p>`;
+    if (R.ci && !R.noGain && S.scope !== "formal") pm += `<p>95% interval: ${f1(R.ci[0])} to ${f1(R.ci[1])}%${R.ciCalc ? " (authors’ calculations)" : ""}</p>`;
     pm += `<p class="src2">Share removed: ${citeRemoved(R)}.</p>`;
     const mtip = pm.replace(/<p class="src2">/g, "<p class=\"u\">").replace(/<\/?p[^>]*>/g, (m0) => (m0.startsWith("</") ? "<br>" : "")).replace(/(<br>)+$/, "");
     v.setAttribute("tabindex", "0"); v.setAttribute("data-tip", mtip);
