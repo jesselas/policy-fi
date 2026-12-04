@@ -91,10 +91,7 @@ jsonLd:
 
 <div class="info-section recent-research">
   <h2 class="section-label">Recent research</h2>
-  <div class="recent-research-grid{% if recentResearch[0]._feature %} has-feature{% endif %}">
-    {% for pub in recentResearch %}
-    {#- A feature (homeFeature in publications.json) fills the left column: kicker,
-        abstract preview, the usual details, and its explainer link at the foot. -#}
+{%- macro rrCard(pub, idx) -%}
     <div class="pub-entry recent-research-card{% if pub._feature %} rr-feature{% endif %}">
       <div class="pub-toggle" aria-expanded="false">
         <span class="pub-toggle-icon"></span>
@@ -122,9 +119,9 @@ jsonLd:
           {% if pub.abstract %}<div class="pub-description">{{ pub.abstract | linkify | safe }}</div>{% endif %}
           {% if pub.extras %}<div class="pub-description"><em>{{ pub.extras | linkify | safe }}</em></div>{% endif %}
           <div class="citation-box">
-            <div class="citation-text" id="cite-recent-{{ loop.index0 }}">{{ pub.citation | linkify | safe }}</div>
+            <div class="citation-text" id="cite-recent-{{ idx }}">{{ pub.citation | linkify | safe }}</div>
             <div class="citation-buttons">
-              <button class="citation-copy" data-cite-id="cite-recent-{{ loop.index0 }}" data-format="plain" aria-label="Copy citation">Copy Citation</button>
+              <button class="citation-copy" data-cite-id="cite-recent-{{ idx }}" data-format="plain" aria-label="Copy citation">Copy Citation</button>
               <button class="citation-copy" data-bibtex='{"authors":"{{ pub.citation.split(".")[0] | replace("'", "") }}","title":"{{ pub.title | replace("'", "") }}","year":"{{ pub.year }}","venue":"{{ pub.publication | replace("'", "") }}","url":"{{ pub.url or "" }}"}' data-format="bibtex" aria-label="Copy BibTeX">BibTeX</button>
             </div>
           </div>
@@ -132,8 +129,27 @@ jsonLd:
       </div>
       {% if pub._feature and pub.explainer %}{% set ex = pub.explainer %}{% set exClass = "explainer-cta--feature" %}{% include "explainer-cta.njk" %}{% endif %}
     </div>
+{%- endmacro %}
+  {#- With a feature (homeFeature in publications.json) the grid has two columns
+      that never share a row: the feature card on the left and a stack of the
+      other cards on the right, so opening any card changes only that card.
+      main.js lines up the collapsed heights (initRecentResearchEqualHeight). -#}
+  {% if recentResearch[0]._feature %}
+  <div class="recent-research-grid has-feature">
+    {{ rrCard(recentResearch[0], 0) }}
+    <div class="rr-stack">
+      {% for pub in recentResearch %}{% if not loop.first %}
+      {{ rrCard(pub, loop.index0) }}
+      {% endif %}{% endfor %}
+    </div>
+  </div>
+  {% else %}
+  <div class="recent-research-grid">
+    {% for pub in recentResearch %}
+    {{ rrCard(pub, loop.index0) }}
     {% endfor %}
   </div>
+  {% endif %}
   <p class="recent-research-more"><a href="/research/">Browse all publications on the Research page →</a></p>
 </div>
 {% endif %}

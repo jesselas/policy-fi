@@ -58,6 +58,11 @@
   --max-width-wide: 1040px;
   --transition: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
   --transition-slow: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  /* Disclosure (toggles that open details): opening eases out over 320 ms, closing
+     is quicker so a dismissed panel gets out of the way. */
+  --disclose-open: 320ms;
+  --disclose-close: 220ms;
+  --disclose-ease: cubic-bezier(0.2, 0, 0, 1);
   --gold-text: #856404;
   /* Category palette — one scale shared by both libraries. Slot N is the Nth
      sidebar row below "Recently Added" on BOTH /research/ and /ai-econ/, so
@@ -1071,16 +1076,25 @@ h2.section-label {
   margin-top: 0.05rem;
 }
 
-.pub-toggle-icon::before {
-  content: '▸';
-}
 
 .pub-toggle[aria-expanded="true"] .pub-toggle-icon {
   color: var(--accent);
 }
 
+/* One CSS triangle everywhere (the /research/ cards set their own size), turned
+   a quarter when open so the change reads as motion rather than a swapped glyph. */
+.pub-toggle-icon::before {
+  content: '';
+  width: 0;
+  height: 0;
+  border-top: 4px solid transparent;
+  border-bottom: 4px solid transparent;
+  border-left: 6px solid currentColor;
+  transition: transform var(--disclose-open) var(--disclose-ease);
+}
+
 .pub-toggle[aria-expanded="true"] .pub-toggle-icon::before {
-  content: '▾';
+  transform: rotate(90deg);
 }
 
 .pub-entry .pub-title {
@@ -1104,26 +1118,52 @@ h2.section-label {
   color: var(--accent);
 }
 
-/* Collapsible publication details */
-/* max-height/overflow clip the panel visually but leave the citation buttons and
-   abstract links inside it tabbable, so a keyboard user tabbing down the page
-   hit invisible controls inside every collapsed card. The fix is the `inert`
-   attribute, toggled with the class in initPubToggles — CSS visibility would
-   also work but interferes with the reveal timing. */
+/* Collapsible publication details
+   The panel animates its real height: a one-row grid whose row goes from 0fr to
+   1fr, so no height is measured or guessed (max-height: none could not animate,
+   and a fixed max-height would clip or lag). The inner box needs min-height: 0
+   and overflow: hidden to shrink to nothing, and no vertical padding (padding
+   cannot be clipped), so its spacing comes from the ::before/::after spacers.
+   Once opened, initPubToggles adds .settled and the inner box stops clipping, so
+   focus rings at its edges show. Closed panels are `inert` (initPubToggles): the
+   links inside them are out of the tab order. */
 .pub-details {
-  max-height: 0;
-  overflow: hidden;
-  transition: max-height 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  display: grid;
+  grid-template-rows: 0fr;
   padding-left: 1.5rem;
+  transition: grid-template-rows var(--disclose-close) var(--disclose-ease);
 }
 
 .pub-details.open {
-  max-height: none;
+  grid-template-rows: 1fr;
+  transition-duration: var(--disclose-open);
 }
 
 .pub-details-inner {
-  padding: 0.5rem 0 0.25rem;
+  min-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(-4px);
+  transition: opacity 140ms ease-out, transform var(--disclose-close) var(--disclose-ease);
 }
+
+.pub-details.open .pub-details-inner {
+  opacity: 1;
+  transform: none;
+  transition: opacity 240ms ease-out 60ms, transform var(--disclose-open) var(--disclose-ease);
+}
+
+.pub-details.open.settled .pub-details-inner {
+  overflow: visible;
+}
+
+.pub-details-inner::before,
+.pub-details-inner::after {
+  content: '';
+  display: block;
+}
+.pub-details-inner::before { height: 0.5rem; }
+.pub-details-inner::after { height: 0.25rem; }
 
 .pub-entry .pub-authors {
   font-size: 0.82rem;
@@ -1276,33 +1316,26 @@ h2.section-label {
 }
 
 /* --- Recent research: feature card ---
-   An entry with homeFeature fills the left column, spanning the two rows the
-   right-hand cards occupy. Its explainer link sits at the foot of the card
-   (margin-top:auto in a flex column), so it stays at the bottom whatever the
-   height. The right-hand cards stretch to share the feature's height while it
-   is collapsed, and return to their own heights when it is opened. */
-/* Two equal rows while collapsed. Opened, row 1 takes the first card's height and
-   row 2 the rest, so the right-hand cards stay together at the top. */
+   An entry with homeFeature fills the left column; the other cards stack in
+   the right column (.rr-stack). The two columns never share a grid row, so
+   opening any card changes only that card. While everything is collapsed the
+   two columns end level: initRecentResearchEqualHeight() in main.js sets the
+   feature's min-height and pads the right-hand headers. The explainer link sits
+   at the foot of the feature card (margin-top: auto in a flex column). */
 .recent-research-grid.has-feature {
-  grid-template-rows: 1fr 1fr;
-}
-.recent-research-grid.has-feature:has(.rr-feature .pub-toggle[aria-expanded="true"]) {
-  grid-template-rows: auto 1fr;
+  align-items: start;
 }
 .recent-research-grid.has-feature .rr-feature {
-  grid-column: 1;
-  grid-row: 1 / span 2;
-  align-self: stretch;
   display: flex;
   flex-direction: column;
+  min-height: var(--rr-feature-min-h, 0);
   padding: 1.15rem 1.25rem 1.15rem;
 }
-.recent-research-grid.has-feature .recent-research-card:not(.rr-feature) {
-  grid-column: 2;
-  align-self: stretch;
-}
-.recent-research-grid.has-feature:has(.rr-feature .pub-toggle[aria-expanded="true"]) .recent-research-card:not(.rr-feature) {
-  align-self: start;
+.rr-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  min-width: 0;
 }
 .rr-feature .pub-title {
   font-size: 1.14rem;
@@ -1321,17 +1354,6 @@ h2.section-label {
 /* Minimum gap above the link when the card is collapsed (details at 0 height) */
 .rr-feature .pub-details { margin-bottom: 0.9rem; }
 
-@media (max-width: 720px) {
-  .recent-research-grid.has-feature,
-  .recent-research-grid.has-feature:has(.rr-feature .pub-toggle[aria-expanded="true"]) {
-    grid-template-rows: none;
-  }
-  .recent-research-grid.has-feature .rr-feature,
-  .recent-research-grid.has-feature .recent-research-card:not(.rr-feature) {
-    grid-column: auto;
-    grid-row: auto;
-  }
-}
 
 /* --- Explainer link (home feature, /research/ cards, /southmod/) ---
    The glyph uses the explainer page's series colours, so the link previews
@@ -3318,6 +3340,9 @@ main.container .page-intro {
   .accordion-content {
     max-height: none !important;
   }
+
+  .pub-details { grid-template-rows: 1fr !important; }
+  .pub-details-inner { opacity: 1 !important; transform: none !important; }
 
   .container {
     max-width: 100%;

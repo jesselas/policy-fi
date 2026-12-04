@@ -210,6 +210,60 @@ function initAccordions() {
   });
 }
 
+/* --- Disclosure panels (.pub-details) ---
+   Opening and closing animate in CSS (grid rows 0fr -> 1fr). While the panel
+   moves, its inner box clips; once fully open it gets .settled and stops
+   clipping, so focus rings and shadows at its edges show. Closing clips again
+   at once. The timer covers a transition that never fires (reduced motion, a
+   panel that was hidden, a quick reverse). */
+function setDisclosure(details, open) {
+  clearTimeout(details._settleT);
+  details.classList.remove('settled');
+  details.classList.toggle('open', open);
+  details.inert = !open;
+  if (!open) return;
+  const settle = () => {
+    clearTimeout(details._settleT);
+    details.removeEventListener('transitionend', onEnd);
+    if (details.classList.contains('open')) details.classList.add('settled');
+  };
+  const onEnd = (e) => { if (e.target === details && e.propertyName === 'grid-template-rows') settle(); };
+  details.addEventListener('transitionend', onEnd);
+  details._settleT = setTimeout(settle, 450);
+}
+
+/* --- Height animation for a class that changes an element's content ---
+   Used by the /ai-econ/ resource cards, whose .expanded class lifts a line clamp
+   (card view) or shows the description and tags (list view), so the new height
+   isn't known in CSS. The element's height animates from its current value to
+   the measured new one, clipped while it moves. Closing keeps the expanded
+   content until the height has shrunk, so text doesn't vanish before the box
+   does. A second click mid-way reverses from where the box is. */
+function toggleWithHeight(el, cls) {
+  const opening = !(el._heightTarget ?? el.classList.contains(cls));
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const from = el.getBoundingClientRect().height;
+  if (el._heightAnim) { el._heightAnim.onfinish = null; el._heightAnim.cancel(); el._heightAnim = null; }
+  el.classList.toggle(cls, opening);
+  if (reduce || !el.animate) { el._heightTarget = undefined; el.style.overflow = ''; return; }
+  const to = el.getBoundingClientRect().height;
+  if (Math.abs(to - from) < 1) { el._heightTarget = undefined; el.style.overflow = ''; return; }
+  if (!opening) el.classList.add(cls);
+  el._heightTarget = opening;
+  el.style.overflow = 'hidden';
+  const anim = el.animate([{ height: from + 'px' }, { height: to + 'px' }], {
+    duration: opening ? 320 : 220,
+    easing: 'cubic-bezier(0.2, 0, 0, 1)'
+  });
+  el._heightAnim = anim;
+  anim.onfinish = () => {
+    if (!opening) el.classList.remove(cls);
+    el.style.overflow = '';
+    el._heightAnim = null;
+    el._heightTarget = undefined;
+  };
+}
+
 /* --- Per-Publication Toggles (collapsed by default) --- */
 function initPubToggles() {
   document.querySelectorAll('.pub-toggle').forEach(toggle => {
@@ -218,7 +272,7 @@ function initPubToggles() {
     toggle.setAttribute('tabindex', '0');
     toggle.setAttribute('role', 'button');
 
-    /* A collapsed panel is clipped by max-height, which hides it visually but
+    /* A collapsed panel is clipped to zero height, which hides it visually but
        leaves the citation buttons and abstract links inside it tabbable — focus
        would vanish into a closed card. `inert` takes the whole subtree out of
        the tab order and the accessibility tree without touching how it paints,
@@ -231,8 +285,7 @@ function initPubToggles() {
       if (!details) return;
       const isOpen = toggle.getAttribute('aria-expanded') === 'true';
       toggle.setAttribute('aria-expanded', !isOpen);
-      details.classList.toggle('open', !isOpen);
-      details.inert = isOpen;
+      setDisclosure(details, !isOpen);
     });
 
     toggle.addEventListener('keydown', (e) => {
@@ -270,24 +323,50 @@ function initRecentResearchCards() {
   });
 }
 
-/* --- Recent Research cards: equalise collapsed height of row-mates ---
-   Pads each card's toggle header (not the card, and not the expandable
-   details) up to the tallest header in its grid row, so collapsed boxes line
-   up. Because it only touches the always-visible header, expanding one card
-   never changes its neighbour. Re-runs on resize and once fonts have loaded. */
+/* --- Recent Research cards: equalise collapsed heights ---
+   Only the always-visible header (the toggle) is padded, through
+   --rr-collapsed-min-h, which CSS drops once a card is open; the details are
+   never touched, so opening one card never changes another.
+   Without a feature: cards in the same grid row get the tallest header of the
+   row. With a feature (left column) and a stack (right column): the shorter
+   column is brought level with the taller one while all are collapsed, the
+   feature through its own min-height, the stack by sharing the difference
+   among its headers. Heights are measured as if collapsed (card height minus
+   its details), so a card that is open while this runs doesn't skew them.
+   Re-runs on resize and once fonts have loaded. */
 function initRecentResearchEqualHeight() {
   const grid = document.querySelector('.recent-research-grid');
   if (!grid) return;
-  // The feature card (left column, two rows tall) is sized by the grid, not padded.
+  const feature = grid.querySelector('.rr-feature');
+  const stack = grid.querySelector('.rr-stack');
   const cards = Array.from(grid.querySelectorAll('.recent-research-card:not(.rr-feature)'));
-  if (cards.length < 2) return;
+  if (!feature && cards.length < 2) return;
+  const toggleOf = card => card.querySelector('.pub-toggle');
+  const collapsedH = card => {
+    const d = card.querySelector('.pub-details');
+    return card.offsetHeight - (d && d.classList.contains('open') ? d.offsetHeight : 0);
+  };
 
   const equalize = () => {
-    const toggles = cards
-      .map(card => card.querySelector('.pub-toggle'))
-      .filter(Boolean);
-    // Reset so we measure natural header heights and regroup rows cleanly.
-    toggles.forEach(t => { t.style.removeProperty('--rr-collapsed-min-h'); });
+    cards.forEach(card => toggleOf(card).style.removeProperty('--rr-collapsed-min-h'));
+    if (feature) {
+      feature.style.removeProperty('--rr-feature-min-h');
+      // One column (phones): nothing to line up.
+      if (!stack || stack.offsetTop !== feature.offsetTop || stack.offsetLeft === feature.offsetLeft) return;
+      const gap = parseFloat(getComputedStyle(stack).rowGap) || 0;
+      const stackH = cards.reduce((sum, c) => sum + collapsedH(c), 0) + gap * Math.max(0, cards.length - 1);
+      const featureH = collapsedH(feature);
+      if (featureH >= stackH) {
+        const extra = (featureH - stackH) / cards.length;
+        cards.forEach(card => {
+          const t = toggleOf(card);
+          t.style.setProperty('--rr-collapsed-min-h', (t.offsetHeight + extra) + 'px');
+        });
+      } else {
+        feature.style.setProperty('--rr-feature-min-h', stackH + 'px');
+      }
+      return;
+    }
     // Group cards by grid row (row-mates share the same offsetTop).
     const rows = new Map();
     cards.forEach(card => {
@@ -296,12 +375,8 @@ function initRecentResearchEqualHeight() {
       rows.get(top).push(card);
     });
     rows.forEach(rowCards => {
-      const rowToggles = rowCards
-        .map(card => card.querySelector('.pub-toggle'))
-        .filter(Boolean);
+      const rowToggles = rowCards.map(toggleOf).filter(Boolean);
       const max = rowToggles.reduce((m, t) => Math.max(m, t.offsetHeight), 0);
-      // Set a floor for the collapsed height; CSS drops it to 0 when the card
-      // is open (aria-expanded="true") so details keep standard spacing.
       rowToggles.forEach(t => { t.style.setProperty('--rr-collapsed-min-h', max + 'px'); });
     });
   };
@@ -960,7 +1035,7 @@ function initLibrary() {
       const selection = window.getSelection();
       const hasSelection = selection && selection.toString().length > 0;
       if (moved || hasSelection) return;
-      card.classList.toggle('expanded');
+      toggleWithHeight(card, 'expanded');
     });
   });
 
