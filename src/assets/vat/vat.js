@@ -1280,7 +1280,7 @@ const DATA = {"order":["RW","UG","MZ","PE"],"countries":{"RW":{"code":"RW","name
     intro() {
       return {
         title: "What is this?",
-        src: "Lastunen and Chang (2026), WIDER Working Paper 2026/129",
+        src: "Lastunen and Chang (2026), WIDER Working Paper 129/2026",
         html: `
 <p>VAT is a major revenue source in developing countries. Poorer households make a larger share of their purchases at informal shops, which may charge no VAT on their sales. Some studies count these purchases as untaxed. VAT then looks more progressive, and more of its revenue seems to go uncollected.</p>
 <p>But informal shops buy from importers, manufacturers, and wholesalers, and some of these goods carry VAT charged at the border or by registered suppliers. Shops outside the VAT system can’t reclaim that VAT, so it stays in their costs and may reach customers through higher prices.</p>
