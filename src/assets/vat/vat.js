@@ -1204,7 +1204,7 @@ const DATA = {"order":["RW","UG","MZ","PE"],"countries":{"RW":{"code":"RW","name
       });
       y += headH + 2 * rowH + gapC;
     });
-    $("#food-key").innerHTML = `<span><i class="key" style="background:var(--up);border-radius:50%;width:10px;height:10px"></i>With upstream VAT, recalculated after the reform (value shown)</span><span><i class="key" style="border:1.8px solid var(--collected);border-radius:50%;width:9px;height:9px"></i>‘Formal only’</span>`;
+    $("#food-key").innerHTML = `<span><i class="key" style="background:var(--up);border-radius:50%;width:10px;height:10px"></i>With upstream VAT, recalculated after the reform</span><span><i class="key" style="border:1.8px solid var(--collected);border-radius:50%;width:9px;height:9px"></i>‘Formal only’</span>`;
     const s2 = $("#pol-reg");
     const W2 = Math.max(280, s2.parentNode.clientWidth);
     const regRows = [
