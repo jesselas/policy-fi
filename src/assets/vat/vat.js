@@ -349,7 +349,7 @@ const DATA = {"order":["RW","UG","MZ","PE"],"countries":{"RW":{"code":"RW","name
     if (slack > 2) { G.extra = Math.floor(slack * 0.9); layoutChain(); }
     root.style.setProperty("--fold-top", Math.max(28, Math.min(80, window.innerHeight + 4 - Math.round(work.getBoundingClientRect().bottom + window.scrollY))) + "px");
   }
-  function incHeight() { return window.innerWidth < 700 ? 190 : window.innerWidth < 1100 ? 236 : 203 - (G.cut || 0) + Math.round(0.42 * G.xh); }
+  function incHeight() { return window.innerWidth <= PHONE ? 228 : window.innerWidth < 700 ? 190 : window.innerWidth < 1100 ? 236 : 203 - (G.cut || 0) + Math.round(0.42 * G.xh); }
   function reserve() {
     const cap = $("#chain-cap"), rk = $("#rev-key"), ik = $("#inc-key"), tp = $(".tabpanel"), narrow = window.innerWidth < 1100;
     [cap, rk, ik, tp].forEach((e) => { e.style.height = e.style.minHeight = ""; });
