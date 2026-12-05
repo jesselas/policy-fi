@@ -8005,5 +8005,88 @@
     "type": "paper",
     "internal": false,
     "highlight": false
+  },
+  {
+    "id": "engelberg-et-al-lookahead-bias-llms",
+    "title": "Lookahead Bias in Large Language Models: Measurement and Mitigation (arXiv)",
+    "url": "https://arxiv.org/abs/2612.05165",
+    "author": "Joseph Engelberg, Songrun He, Linying Lv, Asaf Manela, William Mullins, Luka Vulicevic, Jimmy Wu",
+    "date": "2026-12-03",
+    "description": "A methods paper on lookahead bias: LLMs are trained on recent data, so they may already know the outcomes researchers ask them to predict. It asks whether this materially affects finance research and surveys two kinds of fix. One changes the input, chiefly 'entity neutering', where the LLM strips identifying details from the text. The other changes the model, using chronologically consistent models trained only on data available at each date. Both are illustrated by predicting stock returns from news, with guidance on which tool fits which research setting.",
+    "shortDescription": "How to measure and mitigate LLM lookahead bias in empirical research: entity neutering vs. chronologically consistent models, with a stock-return example.",
+    "category": "Research Papers",
+    "tags": [
+      "lookahead bias",
+      "LLM",
+      "finance",
+      "methods",
+      "forecasting"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "leung-ai-screening-promotion-pipeline",
+    "title": "Artificial Intelligence, Screening, and the Promotion Pipeline (arXiv)",
+    "url": "https://arxiv.org/abs/2612.01082",
+    "author": "Benson Tsz Kin Leung",
+    "date": "2026-12-01",
+    "description": "A theory paper modelling a two-tier firm in which generative AI raises junior workers' productivity but makes their talent harder to read, because it helps weaker workers more. AI pays off only when its productivity gain outweighs worse promotion decisions, so partial adoption can be optimal. AI is most likely to lower manager quality where managerial talent matters most. Short-run profits can rise even when long-run effects are negative, and AI may weaken workers' incentives to build skills.",
+    "shortDescription": "Theory: generative AI boosts juniors but blurs talent signals, degrading promotions, so partial AI use can be optimal for firms.",
+    "category": "Research Papers",
+    "tags": [
+      "economics of AI",
+      "organizations",
+      "promotion",
+      "theory",
+      "labor"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "deming-nobody-knows-ai-jobs-plan-anyway",
+    "title": "Nobody Knows What A.I. Will Do to Jobs. Here's How to Plan Anyway.",
+    "url": "https://thecontextwindowpodcast.substack.com/p/nobody-knows-what-ai-will-do-to-jobs",
+    "author": "David Deming",
+    "date": "2026-12-02",
+    "description": "The written version of Deming's keynote at the SIEPR Fall Policy Forum ('Economic Policy in the Age of AI') in November 2026. He sets out three scenarios: a white-collar wipeout, a broken career ladder, and AI as a normal technology. Each comes with a policy response: wage insurance, an entry-level hiring tax credit with residency-style mentoring, or faster adoption and more competition. He weights the second and third most heavily and names four indicators for telling which future is arriving. A companion video is on his Context Window YouTube channel.",
+    "shortDescription": "Deming's SIEPR keynote: three AI-and-jobs scenarios, a policy response for each, and four indicators to track which one is unfolding.",
+    "category": "Commentary & Analysis",
+    "tags": [
+      "labor markets",
+      "AI policy",
+      "scenarios",
+      "entry-level jobs"
+    ],
+    "featured": false,
+    "type": "article",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "deepmind-antigravity-scientific-literature-skills",
+    "title": "Accurate Scientific Data Curation and Citation Verification with Google Antigravity",
+    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "author": "Anoushka Mazumdar, Lindsay Willmore, Taylan Cemgil, Johannes Welbl",
+    "date": "2026-12-01",
+    "description": "Google DeepMind's launch post for a Scientific Literature plugin in the Antigravity app. Dataset Curator extracts values from papers, figures and supplements into structured datasets, linking each value to its source. Citation Checker verifies bibliography entries and tests whether cited works support the claims attached to them, to catch fabricated or misattributed references. Paper Finder retrieves open-access papers and supplements. The curation benchmarks span the social sciences, with economic elasticities among the example targets, which makes it relevant to meta-analysis and literature work.",
+    "shortDescription": "DeepMind's Antigravity plugin: extract source-linked datasets from papers, verify citations support claims, and fetch open-access papers.",
+    "category": "AI Tools for Research",
+    "tags": [
+      "literature review",
+      "citation checking",
+      "data extraction",
+      "meta-analysis",
+      "tool"
+    ],
+    "featured": false,
+    "type": "tool",
+    "internal": false,
+    "highlight": false
   }
 ]
