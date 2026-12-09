@@ -8192,5 +8192,46 @@
     "type": "tool",
     "internal": false,
     "highlight": false
+  },
+  {
+    "id": "aparicio-brodeur-genai-productivity-expertise-ladder",
+    "title": "Generative AI boosts productivity across the expertise ladder (I4R Discussion Paper)",
+    "url": "https://meta-analysis.cz/ai-productivity/paper/",
+    "author": "Juan P. Aparicio, Abel Brodeur et al.",
+    "date": "2026-11",
+    "description": "Institute for Replication randomized experiment with 286 researchers, from undergraduates to professors in economics, political science, psychology and management, each spending up to seven hours on a published study with or without AI access. AI assistance improved reproduction success, verified error detection, expert-approved robustness checks and referee-report quality, in contrast to the authors' 2024 experiment. Includes a pre-analysis plan and replication package.",
+    "shortDescription": "I4R RCT with 286 researchers: AI access raised reproduction success, error detection, robustness checks and referee-report quality.",
+    "category": "Research Papers",
+    "tags": [
+      "economics",
+      "LLM",
+      "replication",
+      "productivity",
+      "experiment"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "frank-rock-beane-exposed-does-not-mean-hosed",
+    "title": "Exposed does not mean hosed: understanding AI potential at work (arXiv)",
+    "url": "https://arxiv.org/abs/2612.11288",
+    "author": "Morgan R. Frank, Daniel Rock, Matthew Beane, Benjamin Labaschin",
+    "date": "2026-12-07",
+    "description": "Perspective arguing that AI occupational-exposure measures are widely misread as job-loss forecasts: exposure shows where work could change, not whether, when or how. Identifies four failure modes in how exposure is measured and communicated, proposes activity-based, continuous measures with uncertainty intervals, and sets out a research agenda linking exposure to adoption, task change and job loss. Useful for anyone building or citing exposure indices.",
+    "shortDescription": "Exposure indices aren't job-loss forecasts: four failure modes in AI exposure measurement and a better-practice research agenda.",
+    "category": "Research Papers",
+    "tags": [
+      "economics",
+      "AI exposure",
+      "labor markets",
+      "measurement"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
   }
 ]
