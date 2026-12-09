@@ -8088,5 +8088,109 @@
     "type": "tool",
     "internal": false,
     "highlight": false
+  },
+  {
+    "id": "matter-chat-first-data-analytics",
+    "title": "Chat-First Data Analytics (arXiv)",
+    "url": "https://arxiv.org/abs/2612.11415",
+    "author": "Ulrich Matter",
+    "date": "2026-12-07",
+    "description": "Argues against the common workflow of uploading a dataset to a chatbot that writes and runs unverifiable code remotely. Proposes 'chat-first' analytics instead: the LLM only interprets intent and selects tools, pre-validated methods do the computing, and only metadata and aggregates leave the machine. Implements this as prompt2analytics, a Rust econometrics library with 143 methods exposed via MCP and checked against R packages; even a small 3B model performs reasonably, pointing to fully private local use.",
+    "shortDescription": "LLM picks validated econometric tools via MCP instead of writing code; prompt2analytics offers 143 R-checked methods and can run privately on local models.",
+    "category": "AI Tools for Research",
+    "tags": [
+      "econometrics",
+      "LLM",
+      "MCP",
+      "reproducibility",
+      "privacy",
+      "tool"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "chen-et-al-evolution-econometric-methods-ai-topic-modeling",
+    "title": "The Evolution of Econometric Methods: AI-Augmented Topic Modeling (arXiv)",
+    "url": "https://arxiv.org/abs/2612.08511",
+    "author": "Mingli Chen, Tianxi Li, Hongyu Liu, Tianze Tang, Kai Yang, Hanzhe Zhang, Zhengyu Zhang, Wen Zhou",
+    "date": "2026-12-05",
+    "description": "Maps how econometric research changed from 1980 to 2020 across nearly 9,000 methodological papers in thirteen economics journals. An LLM first identifies and defines concepts within each paper, rule-based matching links them into traceable cross-paper classes, and a biterm topic model recovers topics. Finds three overlapping waves, from linear regression and production/demand, through time series peaking around 2000, to a large rise in treatment-effect identification, with shifts appearing earlier in top-five journals.",
+    "shortDescription": "LLM-assisted concept extraction plus topic modeling on ~9,000 papers traces three waves in econometric methods, 1980-2020.",
+    "category": "Research Papers",
+    "tags": [
+      "economics",
+      "LLM",
+      "text as data",
+      "econometrics",
+      "history of economics"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "munger-editors-reject-bad-ai-written-articles",
+    "title": "Editors Should Reject Bad AI-Written Academic Articles Because They're Bad",
+    "url": "https://kevinmunger.substack.com/p/editors-should-reject-bad-ai-written",
+    "author": "Kevin Munger",
+    "date": "2026-12-04",
+    "description": "A journal editor and reviewer reports receiving review requests from reputable social-science journals for manuscripts that appeared largely AI-generated, with missing AI disclosures that editors declined to enforce. Rather than relying on AI detectors, he argues editors should aggressively desk-reject papers whose prose and science fall below standard, since the binding constraint is reviewer time. Also floats small submission fees and per-author submission caps. Relevant to anyone refereeing or editing in economics.",
+    "shortDescription": "Social-science editor argues journals should desk-reject sloppy AI-written papers on quality alone, with no need to prove AI use.",
+    "category": "Commentary & Analysis",
+    "tags": [
+      "academic publishing",
+      "peer review",
+      "AI writing",
+      "social science"
+    ],
+    "featured": false,
+    "type": "article",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "gans-what-is-ai-no-longer-prediction-machines",
+    "title": "What is AI? (It Is No Longer Prediction Machines)",
+    "url": "https://joshuagans.substack.com/p/what-is-ai",
+    "author": "Joshua Gans",
+    "date": "2026-12-07",
+    "description": "The co-author of Prediction Machines revisits his long-held definition of AI as an advance in prediction. He now argues that 'AI' in common usage means LLM-based agents that let people instruct computers in loose natural language instead of precise code. Since that lowers the human cost of using computers, he expects them to be applied to far more tasks, while prediction remains important. A short reframing useful for anyone modelling the economics of AI.",
+    "shortDescription": "Gans drops his 'prediction machines' framing: AI now means agents that make instructing computers cheap, widening what they get used for.",
+    "category": "Commentary & Analysis",
+    "tags": [
+      "economics of AI",
+      "AI agents",
+      "prediction",
+      "innovation"
+    ],
+    "featured": false,
+    "type": "article",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "oecd-ai-index",
+    "title": "The OECD.AI Index",
+    "url": "https://oecd.ai/en/ai-index/overview",
+    "author": "OECD.AI",
+    "date": "2026-12",
+    "description": "A composite index from the OECD.AI Policy Observatory that assesses countries' progress in implementing the OECD AI Recommendation; the OECD stresses it is not a country ranking. Five components map to the AI Principles' policy recommendations: research and development, enabling infrastructure (data, compute), policy environment, jobs and skills, and international cooperation. Currently covers OECD member countries, is updated annually, and comes with a methodology report, giving economists a structured dataset on national AI ecosystems.",
+    "shortDescription": "OECD composite index of national AI ecosystems across R&D, infrastructure, policy, skills and cooperation, covering OECD members.",
+    "category": "AI Tools for Research",
+    "tags": [
+      "AI policy",
+      "measurement",
+      "OECD",
+      "data",
+      "cross-country"
+    ],
+    "featured": false,
+    "type": "tool",
+    "internal": false,
+    "highlight": false
   }
 ]
