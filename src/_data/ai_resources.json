@@ -8233,5 +8233,47 @@
     "type": "paper",
     "internal": false,
     "highlight": false
+  },
+  {
+    "id": "coppola-schaab-structural-macro-ai-agents",
+    "title": "Structural Macroeconomics with AI Agents (arXiv)",
+    "url": "https://arxiv.org/abs/2612.14106",
+    "author": "Antonio Coppola, Andreas Schaab",
+    "date": "2026-12-08",
+    "description": "Proposes estimating and simulating dynamic structural models by replacing the rational-expectations decision rule with the forward pass of a frozen pre-trained language model. In a calibrated two-asset life-cycle model with unemployment risk, the AI-agent households match standard moments and also reproduce consumption puzzles the rational benchmark misses, such as spending cliffs at benefit exhaustion and excess sensitivity, with no parameters fit to those responses. Then used for social-insurance counterfactuals.",
+    "shortDescription": "Swaps the rational household in a life-cycle model for a frozen LLM; the AI agents reproduce consumption puzzles rational models miss.",
+    "category": "Research Papers",
+    "tags": [
+      "economics",
+      "LLM",
+      "AI agents",
+      "macroeconomics",
+      "structural models"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "duan-et-al-frontierecon-benchmark",
+    "title": "FrontierEcon: Can AI Agents Meet the Standards of Economics' Top Five Journals? (arXiv)",
+    "url": "https://arxiv.org/abs/2612.12909",
+    "author": "Yi Duan, Haoran Zhang, Jingwen Wang, Fulin Guo, Bing Su",
+    "date": "2026-12-08",
+    "description": "A benchmark testing whether AI agents can carry out empirical economics studies to top-five journal standards. Built with economists from 30 studies published in 2026, it has agents work from a research brief and data and scores eight systems on 1,603 checkpoints. The best system scores 80.7% on substantive rigor but only 18.7% on top-five mastery. The authors find agents struggle with partial identification and sometimes report causal effects their own diagnostics undercut.",
+    "shortDescription": "Benchmark of AI agents doing top-five-standard empirical economics: decent rigor, but low mastery and overclaimed causal effects.",
+    "category": "Research Papers",
+    "tags": [
+      "economics",
+      "AI agents",
+      "benchmark",
+      "empirical research",
+      "LLM"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
   }
 ]
