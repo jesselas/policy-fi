@@ -8275,5 +8275,110 @@
     "type": "paper",
     "internal": false,
     "highlight": false
+  },
+  {
+    "id": "cunningham-et-al-econometric-decisions-ai-agents-primes",
+    "title": "Understanding the Econometric Decisions of Autonomous AI Agents When Presented With Intentional and Unintentional Primes (arXiv)",
+    "url": "https://arxiv.org/abs/2612.16805",
+    "author": "Scott Cunningham, Jane Barker, William Hitchcock, Bharat Venkat, Lief Esbenshade",
+    "date": "2026-12-10",
+    "description": "Runs Opus 4.6 and Opus 5 coding agents 3,200 times on the same empirical question, the employment effect of the minimum wage, under 16 conditions. The goal is to see how consistent their reports are and whether cues in the agent's environment steer its methods. Two identical Opus 5 runs report the same estimate only 1% of the time. A DiD methods guide nearly removes TWFE use, but other contextual cues bring it back. The authors urge researchers to state the estimand and the reasons for each specification choice.",
+    "shortDescription": "3,200 AI-agent runs on one minimum-wage question: estimates rarely replicate, and environmental cues steer the methods agents choose.",
+    "category": "Research Papers",
+    "tags": [
+      "economics",
+      "AI agents",
+      "econometrics",
+      "reproducibility",
+      "Claude"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "bastani-et-al-genai-without-guardrails-harm-learning",
+    "title": "Generative AI without guardrails can harm learning: Evidence from high school mathematics (PNAS)",
+    "url": "https://www.pnas.org/doi/10.1073/pnas.2422633122",
+    "author": "Hamsa Bastani, Osbert Bastani, Alp Sungu, Haosen Ge, Özge Kabakcı, Rei Mariman",
+    "date": "2025-06-25",
+    "description": "A field experiment giving nearly 1,000 high school math students GPT-4 tutors: a standard ChatGPT-style interface or a version with teacher-designed safeguards. Both raise practice performance (48% and 127%). Once access is removed, though, students who had the unguarded tutor score 17% lower on exams than the control group, because they used it as a crutch. The safeguarded tutor largely avoids this. A widely cited causal study of how AI tool design affects skill formation.",
+    "shortDescription": "RCT with ~1,000 students: GPT-4 boosts practice scores, but without guardrails it lowers later exam performance by 17%.",
+    "category": "Research Papers",
+    "tags": [
+      "economics",
+      "generative AI",
+      "education",
+      "field experiment",
+      "skill formation"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "google-ai-economy-atlas-2",
+    "title": "Useful, Ubiquitous, Uneven: Findings from Google's AI & Economy ATLAS 2.0 (arXiv)",
+    "url": "https://arxiv.org/abs/2612.24667",
+    "author": "Rossi Abi-Rafeh, Guillaume Aimard, Yiyuan Chen, Mihai Codreanu, Zanna Iscenko, Joseph Levine, Shree Pandya, Vivek Sampathkumar, Scott Strand, Jacob Light, Natalia Ordaz Reynoso, Arthur Turrell, Daniel Rock, Anu Madgavkar, Fabien Curto Millet, James Manyika",
+    "date": "2026-12-15",
+    "description": "Second edition of Google's usage-based study of AI in the economy, built on 60 million de-identified Gemini App, AI Mode and API interactions across 151 countries. Its headline: AI diffusion is broad but shallow. AI touches most jobs but rarely most of a job, since 250 of 2,083 O*NET work activities generate 73% of work-related use. Also covers cross-country and subnational diffusion (mostly a gap in reach, not depth), the young-adult adoption gap, and AI use for self-directed learning.",
+    "shortDescription": "60M Gemini interactions in 151 countries: AI touches most jobs but rarely most of a job; adoption gaps are about reach, not depth.",
+    "category": "Research Papers",
+    "tags": [
+      "economics",
+      "AI adoption",
+      "labor markets",
+      "usage data",
+      "O*NET"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "song-et-al-formalecon-lean-economic-theory",
+    "title": "FormalEcon: A Multi-Agent System for Formal Verification and Problem Solving in Economic Theory (arXiv)",
+    "url": "https://arxiv.org/abs/2612.23709",
+    "author": "Ruibo Song, Ce Li, Ethan X. Fang, Junwei Lu, Zhuoran Yang, Dirk Bergemann",
+    "date": "2026-12-15",
+    "description": "A multi-agent LLM system built on the Lean proof assistant that verifies published economic theory and solves open-ended theory problems without answer keys. Separate agents write statements, prove them and audit them. Across a graduate micro textbook and four papers (110 results), it proved 86 as printed and found counterexamples, paired with proved companion statements, for 22. It also answered all formalizable parts of 98 doctoral problems. The code and the audited Lean library are open-sourced.",
+    "shortDescription": "Lean-based multi-agent LLM system that machine-checks economic theory: verifies textbook and paper results, flags gaps; open-sourced.",
+    "category": "Research Papers",
+    "tags": [
+      "economics",
+      "AI agents",
+      "economic theory",
+      "formal verification",
+      "Lean"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "sharp-et-al-ai-usage-data-labor-market-research",
+    "title": "Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs (arXiv)",
+    "url": "https://arxiv.org/abs/2612.15240",
+    "author": "Matthew Sharp, Ole Teutloff, Bharat Chandar, Mateo Petel, Rishi Bommasani",
+    "date": "2026-12-09",
+    "description": "Reviews the usage-data studies that Anthropic, OpenAI, Microsoft and Google publish on what people ask AI to do. It identifies eight limitations that restrict their use for AI-and-jobs policy, chief among them that platforms cannot be compared and their statistics cannot be combined. It proposes two reporting tiers: comparable public releases, and a controlled-access tier that accredited researchers could link to job postings and employment records. A useful guide for economists working with AI usage data.",
+    "shortDescription": "Reviews AI-lab usage-data studies, names eight limits for labor research, and proposes a two-tier reporting standard for researchers.",
+    "category": "Research Papers",
+    "tags": [
+      "economics",
+      "AI usage data",
+      "labor markets",
+      "measurement",
+      "policy"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
   }
 ]
