@@ -8380,5 +8380,47 @@
     "type": "paper",
     "internal": false,
     "highlight": false
+  },
+  {
+    "id": "manso-verdun-thompson-ai-falling-costs-theory-research",
+    "title": "AI Disruption and Falling Costs in Theory Research (arXiv)",
+    "url": "https://arxiv.org/abs/2612.23038",
+    "author": "Gabriel Manso, Claudio Mayrink Verdun, Neil Thompson",
+    "date": "2026-10-09",
+    "description": "Tests frontier model releases from December 2024 to April 2026 on open theory questions taken from 254 recent arXiv papers in seven fields, economics among them, with the authors' answers hidden from the models. The share of problems where a model reached the paper's conclusion rose from 2.8% (o1) to 34.6% (GPT-5.5), about 22 percentage points a year, at roughly $15 per successful answer. The authors argue that theoretical work is becoming far cheaper and more widely accessible.",
+    "shortDescription": "AI models' success on open theory problems from recent papers (incl. economics) rose from 2.8% to 34.6% in 16 months, at ~$15 per solved problem.",
+    "category": "Research Papers",
+    "tags": [
+      "economics",
+      "theory",
+      "AI capabilities",
+      "research production",
+      "LLM"
+    ],
+    "type": "paper",
+    "featured": false,
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "anthropic-economic-index-undercurrents",
+    "title": "Anthropic Economic Index report: Undercurrents",
+    "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+    "author": "Russell Legate-Yang, Eva Lyubich, Ryan Heller, Maxim Massenkoff, Peter McCrory",
+    "date": "2026-12-15",
+    "description": "Anthropic's December 2026 Economic Index report, released alongside the switch to monthly data releases (Chat, Cowork, API and Claude Code datasets on Hugging Face, treated as a new baseline). It finds labor productivity growing faster in AI-exposed industries, an estimated 0.3 to 1 percentage point a year of added US productivity growth since 2025, while unemployment and pay gaps between more and less exposed workers have held steady. Also reports rising self-assessed productivity gains among Claude users and falling enrollment in computing majors.",
+    "shortDescription": "Anthropic Economic Index: AI visible in productivity of exposed industries but not yet in unemployment or wages; Index data now released monthly.",
+    "category": "Research Papers",
+    "tags": [
+      "economics",
+      "productivity",
+      "labor markets",
+      "Anthropic Economic Index",
+      "data"
+    ],
+    "type": "report",
+    "featured": false,
+    "internal": false,
+    "highlight": false
   }
 ]
