@@ -8422,5 +8422,47 @@
     "featured": false,
     "internal": false,
     "highlight": false
+  },
+  {
+    "id": "codreanu-imas-mateos-garcia-ai-in-science-early-insights-2",
+    "title": "AI in Science: Early Insights, version 2.0 (Google)",
+    "url": "https://ai.google/static/documents/AIinScience2.0.pdf",
+    "author": "Mihai Codreanu, Alex Imas, Juan Mateos-Garcia, Joseph Emmens, Evalyne W. Muiruri, Arthur Turrell, Julian Jacobs, Atoosa Kasirzadeh, Ana Trišović, Yiyuan Chen, Shree Pandya, Tanya Rodchenko, Catherine Pollard, Scott Strand, Daniel Rock, Zanna Iscenko, Fabien Curto Millet, Neil Thompson, Demis Hassabis, James Manyika",
+    "date": "2026-12",
+    "description": "Expanded second version of the Google/DeepMind study of how scientists use AI (v1 was the September arXiv paper). It now combines about 1 million Gemini science interactions, over 185,000 agentic trajectories from Google Antigravity, an inventory of more than 22,000 specialized AI tools, and surveys of over 1,600 scientists, mapped to an MIT FutureTech task taxonomy. AI is used in most scientific tasks, with economics among the most heavily covered fields. Users report saving about 8 hours a week, and as early stages get easier, bottlenecks shift to verification.",
+    "shortDescription": "Version 2.0 of Google's AI-in-science study: 1M Gemini interactions, 185k agent runs, 1,600 scientists. Wide AI use, ~8 hours/week saved.",
+    "category": "Research Papers",
+    "tags": [
+      "economics of science",
+      "productivity",
+      "AI agents",
+      "survey",
+      "LLM"
+    ],
+    "type": "paper",
+    "featured": false,
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "filippucci-et-al-oecd-ai-adoption-widespread-shallow",
+    "title": "AI adoption is widespread but still shallow: Evidence from the new Global Economic Survey on AI (OECD Artificial Intelligence Papers)",
+    "url": "https://www.oecd.org/en/publications/ai-adoption-is-widespread-but-still-shallow_ab2795bf-en.html",
+    "author": "Francesco Filippucci, Peter Gal, Tomasz Kozluk, Matthias Schief, Filiz Unsal, Andrea Cancellieri",
+    "date": "2026-12-11",
+    "description": "OECD Artificial Intelligence Paper presenting the first results from the OECD's new Global Economic Survey on AI, a cross-country survey of how people use AI at home and at work. Its headline finding is in the title: AI use is now common, but its use in work and in core job tasks is still shallow. A new comparable cross-country data source on AI adoption, and a reference for anyone measuring AI diffusion or its likely productivity effects.",
+    "shortDescription": "OECD paper on the new Global Economic Survey on AI: adoption is widespread, but use at work and in core tasks remains shallow.",
+    "category": "Research Papers",
+    "tags": [
+      "economics",
+      "AI adoption",
+      "survey",
+      "productivity",
+      "OECD"
+    ],
+    "type": "report",
+    "featured": false,
+    "internal": false,
+    "highlight": false
   }
 ]
