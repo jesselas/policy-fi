@@ -8464,5 +8464,89 @@
     "featured": false,
     "internal": false,
     "highlight": false
+  },
+  {
+    "id": "wang-et-al-experimental-economics-meets-llms-tactics",
+    "title": "When Experimental Economics Meets Large Language Models: Evidence-based Tactics (arXiv)",
+    "url": "https://arxiv.org/abs/2505.21371",
+    "author": "Shu Wang, Zijun Yao, Shuhuai Zhang, Jianuo Gai, Tracy Xiao Liu, Songfa Zhong",
+    "date": "2025-05",
+    "description": "A methods paper for economists who run economic experiments with LLMs as subjects. It notes that no established design guidelines exist yet, combines experimental-economics principles with findings from LLM research to set out the main design and implementation choices, and runs two sets of experiments to test how those choices change model responses. From the results it proposes six practical tactics. Version 3 (December 2026) is the current revision.",
+    "shortDescription": "Six evidence-based tactics for designing and running economic experiments with LLMs as subjects, tested in two sets of experiments.",
+    "category": "Research Papers",
+    "tags": [
+      "economics",
+      "LLM",
+      "experimental economics",
+      "simulated agents",
+      "research methods"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "ma-zachariadis-revealed-preferences-llm-bidders",
+    "title": "Revealed Preferences of Language-Model Bidders (arXiv)",
+    "url": "https://arxiv.org/abs/2612.20659",
+    "author": "Hao Ma, Konstantinos E. Zachariadis",
+    "date": "2026-12-13",
+    "description": "Asks what LLM bids in second-price auctions reveal about a model's objectives. The authors prove that spite, regard for the seller and a misread payment rule can produce identical bid probabilities, and show how varying shares and recipients can separate them. Exploratory experiments with two small OpenAI models find that restating the same value changes bids, sharply for one model. The takeaway for researchers using LLMs as economic agents: compare choices across restatements before inferring preferences.",
+    "shortDescription": "LLM auction bids can't reveal objectives without testing restatements; theory plus experiments show framing shifts bids.",
+    "category": "Research Papers",
+    "tags": [
+      "economics",
+      "LLM",
+      "simulated agents",
+      "auctions",
+      "revealed preference"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "evans-ai-revolutionize-historical-research",
+    "title": "How AI Can Revolutionize Historical Research",
+    "url": "https://www.ggd.world/p/how-ai-can-revolutionize-historical",
+    "author": "Alice Evans",
+    "date": "2026-12-13",
+    "description": "An essay arguing that AI lets one researcher systematically analyze digitized archives across languages and centuries, replacing selective cherry-picking with corpus-wide measurement. Evans illustrates with her own Claude-assisted analyses of Latin burial inscriptions and a corpus of European plays, sets out a quantify-then-read-closely workflow with caveats about AI errors and elite-biased records, and lists research questions and online databases. Useful for economic historians.",
+    "shortDescription": "Alice Evans on using AI to analyze digitized historical archives at scale, with worked examples, caveats and a list of databases.",
+    "category": "Commentary & Analysis",
+    "tags": [
+      "economic history",
+      "LLM",
+      "text as data",
+      "Claude",
+      "archives"
+    ],
+    "featured": false,
+    "type": "article",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "cunningham-catch-a-crook-with-ai",
+    "title": "If Everyone Can Catch a Crook with AI, Then Will We Stop Caring?",
+    "url": "https://causalinf.substack.com/p/if-everyone-can-catch-a-crook-with",
+    "author": "Scott Cunningham",
+    "date": "2026-12-16",
+    "description": "Cunningham predicts that in 2027 AI tools will routinely catch researchers who fabricate data, for example by pointing Claude at replication repositories. Using the LaCour case as an example of forensic red flags, he argues that once detection is cheap and automated, both the prestige of forensic work and the stigma of fraud may fall, much as stigma around AI-assisted writing has. A short essay on research integrity as AI spreads.",
+    "shortDescription": "Cunningham predicts AI will make catching data fabrication routine, and asks whether cheap detection will erode the stigma of fraud.",
+    "category": "Commentary & Analysis",
+    "tags": [
+      "economics",
+      "research integrity",
+      "replication",
+      "AI",
+      "profession"
+    ],
+    "featured": false,
+    "type": "article",
+    "internal": false,
+    "highlight": false
   }
 ]
