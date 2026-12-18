@@ -1,0 +1,117 @@
+---
+layout: base.njk
+title: "Uganda’s 2026 income tax reform"
+description: "Who gains from Uganda’s July 2026 income tax reform: the cost and gains among employees from PAYE records, and the gains by household from a survey adjusted to those records."
+permalink: /pit/
+noindex: true
+fullPage: true
+pageHead: pit-head.njk
+pageHeader: pit-header.njk
+eleventyExcludeFromCollections: true
+---
+<div class="paperx" id="paperx">
+{% raw %}
+<div class="page">
+  <div class="page-top" id="page-top"></div>
+
+  <div class="work">
+    <section class="panel" aria-labelledby="h-flow">
+      <div class="panel-head"><h2 id="h-flow">From employees to households</h2><button class="hlink" type="button" data-drawer="flow">How it works</button></div>
+      <svg id="flow" role="img" aria-label="Employees on PAYE returns by monthly pay, formal employees by household consumption decile, and all Ugandans by consumption decile"></svg>
+      <p class="cap" id="flow-cap"></p>
+      <div class="controls" id="controls">
+        <div class="ctl wide">
+          <div class="ctl-label"><span><span class="lg" data-l="Columns sized by">Columns sized by</span><span class="sm" data-l="Sized by">Sized by</span></span></div>
+          <div class="seg" role="radiogroup" aria-label="Columns sized by" data-key="size">
+            <button type="button" role="radio" data-v="emp">Employees</button>
+            <button type="button" role="radio" data-v="gain"><span class="lg" data-l="Their tax cut">Their tax cut</span><span class="sm" data-l="Tax cut">Tax cut</span></button>
+          </div>
+        </div>
+        <div class="ctl wide">
+          <div class="ctl-label"><span><span class="term" data-term="adj" tabindex="0"><span class="lg" data-l="How the survey is adjusted to the PAYE records">How the survey is adjusted to the PAYE records</span><span class="sm" data-l="Survey">Survey</span></span></span><button class="hlink" type="button" data-drawer="adj" aria-label="More"><span class="lg" data-l="More">More</span><span class="sm" data-l="?">?</span></button></div>
+          <div class="seg" role="radiogroup" aria-label="Survey adjustment" data-key="adj">
+            <button type="button" role="radio" data-v="unadjusted"><span class="lg" data-l="Not adjusted">Not adjusted</span><span class="sm" data-l="None">None</span></button>
+            <button type="button" role="radio" data-v="method_3A"><span class="lg" data-l="Counts only">Counts only</span><span class="sm" data-l="Counts">Counts</span></button>
+            <button type="button" role="radio" data-v="method_3B"><span class="lg" data-l="Counts and top pay">Counts and top pay</span><span class="sm" data-l="Main">Main</span></button>
+            <button type="button" role="radio" data-v="method_3C"><span class="lg" data-l="Top counts">Top counts</span><span class="sm" data-l="Top">Top</span></button>
+            <button type="button" role="radio" data-v="method_2A"><span class="lg" data-l="BFM type">BFM type</span><span class="sm" data-l="BFM">BFM</span></button>
+            <button type="button" role="radio" data-v="method_4B"><span class="lg" data-l="Full BFM">Full BFM</span><span class="sm" data-l="BFM+">BFM+</span></button>
+          </div>
+        </div>
+        <div class="ctl wide">
+          <div class="ctl-label"><span><span class="term" data-term="eti" tabindex="0"><span class="lg" data-l="Response of taxable income (elasticity)">Response of taxable income (elasticity)</span><span class="sm" data-l="Response">Response</span></span></span><button class="hlink" type="button" data-drawer="resp" aria-label="More"><span class="lg" data-l="More">More</span><span class="sm" data-l="?">?</span></button></div>
+          <div class="seg" role="radiogroup" aria-label="Elasticity of taxable income" data-key="eti">
+            <button type="button" role="radio" data-v="0"><span class="lg" data-l="None (static)">None (static)</span><span class="sm" data-l="None">None</span></button>
+            <button type="button" role="radio" data-v="0.1">0.1</button>
+            <button type="button" role="radio" data-v="0.35">0.35</button>
+            <button type="button" role="radio" data-v="0.5">0.5</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="side">
+      <section class="panel" aria-labelledby="h-emp">
+        <div class="panel-head"><h2 id="h-emp">Employees on PAYE returns, by pay</h2><button class="hlink" type="button" data-drawer="emp">Method</button></div>
+        <div class="figline"><span class="v" id="cost-v"></span><span class="t" id="cost-t"></span></div>
+        <div class="tabs" role="tablist" data-key="et"><button type="button" role="tab" data-v="pct"><span class="lg" data-l="Gain, % of income">Gain, % of income</span><span class="sm" data-l="% of income">% of income</span></button><button type="button" role="tab" data-v="ugx"><span class="lg" data-l="Gain, UGX a year">Gain, UGX a year</span><span class="sm" data-l="UGX">UGX</span></button><button type="button" role="tab" data-v="share"><span class="one" data-l="Share of the cut">Share of the cut</span></button></div>
+        <svg id="emp" role="img" aria-label="Gain from the reform by decile of gross employment income"></svg>
+      </section>
+      <section class="panel" aria-labelledby="h-hh">
+        <div class="panel-head"><h2 id="h-hh">Households, by <span class="term" data-term="decile" tabindex="0">consumption decile</span></h2><button class="hlink" type="button" data-drawer="hh">Method</button></div>
+        <svg id="grp" role="img" aria-label="Share of the tax cut by group of households"></svg>
+        <div class="keyrow grp-key" id="grp-key"></div>
+        <p class="grp-t" id="grp-t"></p>
+        <div class="tabs" role="tablist" data-key="ht"><button type="button" role="tab" data-v="share"><span class="one" data-l="Share of the cut">Share of the cut</span></button><button type="button" role="tab" data-v="gaining"><span class="lg" data-l="Households gaining">Households gaining</span><span class="sm" data-l="Gaining">Gaining</span></button><button type="button" role="tab" data-v="pct"><span class="lg" data-l="Gain, % of consumption">Gain, % of consumption</span><span class="sm" data-l="% of consumption">% of consumption</span></button></div>
+        <svg id="hh" role="img" aria-label="Gain from the reform by household consumption decile"></svg>
+      </section>
+      <section class="panel" aria-labelledby="h-out">
+        <div class="panel-head"><h2 id="h-out">Poverty, inequality, and responses</h2><button class="hlink" type="button" data-drawer="resp">Method</button></div>
+        <div class="stats" id="stats"></div>
+      </section>
+    </div>
+  </div>
+
+  <details class="fold" id="sources">
+    <summary><h2>Two data sources</h2><span class="fold-hint">Show</span></summary>
+    <div class="fold-body">
+      <p class="lede-s" id="src-lede"></p>
+      <div class="cols">
+        <div class="fig"><h3>Personal income tax before the reform, UGX billion a year</h3><svg id="src-pit" role="img" aria-label="Personal income tax before the reform by data source"></svg></div>
+        <div class="fig"><h3>Cost of the reform, UGX billion a year</h3><svg id="src-cost" role="img" aria-label="Cost of the reform by data source"></svg></div>
+      </div>
+      <div class="notes"><p class="notes-label">Notes and sources</p><p id="src-notes"></p></div>
+    </div>
+  </details>
+
+  <details class="fold" id="sens">
+    <summary><h2><span class="lg" data-l="Sensitivity and supporting evidence">Sensitivity and supporting evidence</span><span class="sm" data-l="Sensitivity">Sensitivity</span></h2><span class="fold-hint">Show</span></summary>
+    <div class="fold-body">
+      <p class="lede-s" id="sens-lede"></p>
+      <div class="fig"><h3>Household results by survey adjustment</h3><div class="tablewrap" id="sens-table"></div></div>
+      <div class="fig"><h3>Responses through marginal tax rates</h3><div class="tablewrap" id="beh-table"></div></div>
+      <ul class="caveats" id="caveats"></ul>
+      <div class="notes"><p class="notes-label">Notes and sources</p><p id="sens-notes"></p></div>
+    </div>
+  </details>
+
+  <details class="fold" id="paper">
+    <summary><h2>Paper</h2><span class="fold-hint">Show</span></summary>
+    <div class="fold-body">
+      <p class="cite">Kaidu Barugahara, T., J. Lastunen, N. Musoke, and J. Okello Ayo (2026). ‘Income Tax Relief and Household Inequality: Uganda’s 2026 Reform’. WIDER Working Paper, draft. Helsinki: UNU-WIDER.</p>
+      <div class="foot-links"><a class="soon" tabindex="0" data-tip="Available when the working paper is published.">Paper (PDF)</a> <a class="soon" tabindex="0" data-tip="Available when the working paper is published.">Online appendix</a> <button class="linkbtn" type="button" data-drawer="intro">What is this?</button> <button class="linkbtn" type="button" data-drawer="adj">Survey adjustment</button></div>
+      <div class="notes"><p class="notes-label">About the numbers</p><p>All numbers come from the working paper draft of December 2026 and the results files behind its tables. Employees: UGAMOD-TAX v2.0 on the PAYE returns of the Uganda Revenue Authority for FY2024/25, uprated to July 2026. Households: UGAMOD v3.1 on the Uganda National Household Survey 2023/24, adjusted to the PAYE records, at July 2026 prices. Intervals are 95% bootstrap intervals from 500 replicates of the survey design.</p></div>
+    </div>
+  </details>
+</div>
+
+<div class="scrim" id="scrim" hidden></div>
+<div class="tip" id="tip" role="tooltip" hidden></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden>
+  <div class="drawer-head"><h2 id="drawer-title"></h2><button class="close" type="button" id="drawer-close" aria-label="Close"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 2l10 10M12 2L2 12" stroke="currentColor" stroke-width="1.5"/></svg></button></div>
+  <div class="drawer-body" id="drawer-body"></div>
+</aside>
+{% endraw %}
+</div>
+<script src="/assets/pit/d3.min.js"></script>
+<script src="/assets/pit/page.js?v={{ buildId }}"></script>
