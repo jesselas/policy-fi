@@ -215,15 +215,17 @@ h1, h2, h3, h4 {
   letter-spacing: -0.01em;
 }
 
+/* Headings scale smoothly from 400 px (phone sizes) to 1024 px (desktop sizes)
+   instead of jumping at 768 and 480 px; rem keeps browser zoom working. */
 h1 {
-  font-size: 2.25rem;
+  font-size: clamp(1.4rem, 0.855rem + 2.18vw, 2.25rem);
   font-weight: 500;
   line-height: 1.2;
   margin-bottom: 0.5rem;
 }
 
 h2 {
-  font-size: 1.55rem;
+  font-size: clamp(1.15rem, 0.894rem + 1.026vw, 1.55rem);
   font-weight: 500;
   line-height: 1.25;
   margin-top: 2.75rem;
@@ -231,7 +233,7 @@ h2 {
 }
 
 h3 {
-  font-size: 1.15rem;
+  font-size: clamp(1.05rem, 0.986rem + 0.256vw, 1.15rem);
   font-weight: 500;
   line-height: 1.35;
   margin-top: 1.75rem;
@@ -1952,9 +1954,7 @@ main.container .page-intro {
     --max-width: 100%;
   }
 
-  h1 { font-size: 1.75rem; }
-  h2 { font-size: 1.3rem; margin-top: 2rem; }
-  h3 { font-size: 1.05rem; }
+  h2 { margin-top: 2rem; }
 
   /* Nav: name left, theme + hamburger right */
   .nav-container {
@@ -2186,8 +2186,6 @@ main.container .page-intro {
 
 /* --- Responsive: Small phone (≤480px) --- */
 @media (max-width: 480px) {
-  h1 { font-size: 1.4rem; }
-  h2 { font-size: 1.15rem; }
 
   /* Tighter type and gap on small phones while retaining the 2 × 2 grid. */
   .info-grid.footer-link-grid {
