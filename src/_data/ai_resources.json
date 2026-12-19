@@ -8548,5 +8548,47 @@
     "type": "article",
     "internal": false,
     "highlight": false
+  },
+  {
+    "id": "dorn-et-al-generative-ai-and-unemployment",
+    "title": "Generative AI and Unemployment (working paper)",
+    "url": "https://jklaeui.github.io/download/DEKMS_genai_unemployment.pdf",
+    "author": "David Dorn, Giulian Etingin-Frati, Jeremias Klaeui, Andreas I. Mueller, Michael Siegenthaler",
+    "date": "2026-12-11",
+    "description": "Uses Swiss unemployment insurance records in an event-study design, comparing occupations with different GenAI exposure within the same industry, before and after ChatGPT. Unemployment at the 90th exposure percentile rose 44% more than at the 10th, with the largest effects among university graduates and in high-adoption industries. Under the authors’ assumptions, GenAI raised the unemployment rate by 0.8 pp, over half the rise in private-sector unemployment.",
+    "shortDescription": "Swiss admin data: GenAI-exposed occupations saw unemployment rise 44% more (90th vs 10th pct), an estimated +0.8 pp to the jobless rate.",
+    "category": "Research Papers",
+    "tags": [
+      "economics",
+      "labor",
+      "unemployment",
+      "generative AI",
+      "Switzerland"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "nyfed-ai-exposure-labor-market-pessimism",
+    "title": "AI Exposure and the Rise of Labor Market Pessimism",
+    "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/",
+    "author": "Annika Johnson, Gizem Kosar, Eungik Lee, Nick Montalbano, Wilbert van der Klaauw",
+    "date": "2026-12-16",
+    "description": "A NY Fed Liberty Street Economics post using Survey of Consumer Expectations data. It finds that since 2024, workers in highly AI-exposed occupations expect more layoffs than less-exposed workers and are more pessimistic about U.S. unemployment, with the gap widening after ChatGPT and again after Claude Code. As of June 2026, high-exposure workers put a 53% higher likelihood on rising unemployment. Useful as evidence on how workers’ beliefs respond to AI.",
+    "shortDescription": "NY Fed: workers in AI-exposed occupations expect more layoffs and rising unemployment, a gap that widened after ChatGPT and Claude Code.",
+    "category": "Research Papers",
+    "tags": [
+      "economics",
+      "labor",
+      "expectations",
+      "AI exposure",
+      "Federal Reserve"
+    ],
+    "featured": false,
+    "type": "article",
+    "internal": false,
+    "highlight": false
   }
 ]
