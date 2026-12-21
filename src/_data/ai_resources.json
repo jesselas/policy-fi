@@ -8590,5 +8590,46 @@
     "type": "article",
     "internal": false,
     "highlight": false
+  },
+  {
+    "id": "kessler-taubinsky-forecast-information-ai-predictions",
+    "title": "Forecast Information: A Practitioner's Guide to Incorporating AI Predictions Into Empirical Measurement (arXiv)",
+    "url": "https://arxiv.org/abs/2612.02894",
+    "author": "Ryan Kessler, Dmitry Taubinsky",
+    "date": "2026-12-01",
+    "description": "An econometrics paper giving a statistical framework for using AI forecasts alongside empirical estimates from A/B tests, conjoint analyses and quasi-experiments. Its key quantity, \"forecast information\", measures how much forecast variation reflects true effects. Applied to AI forecasts for over 1,500 Amazon A/B tests, the best setup (a stronger model with in-context examples) is worth about a 37-38% larger sample per test. A practical guide for researchers weighing AI predictions as data.",
+    "shortDescription": "Framework for combining AI forecasts with experimental estimates; on 1,500+ Amazon A/B tests, good forecasts are worth ~37% more sample.",
+    "category": "Research Papers",
+    "tags": [
+      "economics",
+      "LLM",
+      "econometrics",
+      "forecasting",
+      "experiments"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "fradkin-bjorkegren-new-institutions-economics-of-ai",
+    "title": "We Need New Institutions for the Economics of AI",
+    "url": "https://empiricrafting.substack.com/p/we-need-new-institutions-for-the",
+    "author": "Andrey Fradkin, Daniel Björkegren",
+    "date": "2026-12-17",
+    "description": "A Justified Posteriors essay arguing that slow, retrospective academic publishing and institutions like the NBER are ill-suited to tracking AI's economic effects. The authors sketch alternatives: an observatory of AI's effects in developing countries, an independent economics evaluator with privileged access to lab data, a forecasting institution, labs on agentic collusion and multi-agent alignment, firm-microdata efforts, and new seminar communities.",
+    "shortDescription": "Fradkin and Björkegren propose new institutions for AI economics: lab-data evaluators, forecasting bodies, agentic-competition labs and seminars.",
+    "category": "Commentary & Analysis",
+    "tags": [
+      "economics",
+      "AI",
+      "research infrastructure",
+      "profession"
+    ],
+    "featured": false,
+    "type": "article",
+    "internal": false,
+    "highlight": false
   }
 ]
