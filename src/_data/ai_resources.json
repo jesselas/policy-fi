@@ -8631,5 +8631,131 @@
     "type": "article",
     "internal": false,
     "highlight": false
+  },
+  {
+    "id": "ramani-zhang-adversarial-hiring",
+    "title": "Adversarial Hiring (Job Market Paper)",
+    "url": "https://arjunramani.com/files/adversarial-hiring.pdf",
+    "author": "Arjun Ramani, Whitney Zhang",
+    "date": "2026-12-07",
+    "description": "MIT job market paper modelling hiring as a game in which applicant and firm technologies change the information environment. Using a new panel linking hiring processes and outcomes for nearly 10,000 firms, it finds generative AI erodes the signal in résumé text, and firms respond by leaning on recruiters, referrals, experience and interviews and by hiring less, which explains about one-fifth of the relative slowdown in entry-level hiring since 2023. Automated assessments in the 2010s had the opposite, signal-enhancing effect.",
+    "shortDescription": "Generative AI erodes hiring signals; firms shift to referrals, experience and interviews, explaining ~1/5 of the entry-level hiring slowdown since 2023.",
+    "category": "Research Papers",
+    "tags": [
+      "economics",
+      "AI",
+      "labor markets",
+      "hiring",
+      "signaling"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "deming-ai-harder-to-get-hired-video",
+    "title": "How A.I. Makes It Harder to Get Hired - and What Employers Want Now",
+    "url": "https://www.youtube.com/watch?v=NeEvCNVfpfw",
+    "author": "David Deming",
+    "date": "2026-12-16",
+    "description": "Episode of David Deming's series The Context Window walking through Ramani and Zhang's \"Adversarial Hiring\" paper. Deming explains signal erosion: when anyone can use AI to polish a cover letter, employers discount such signals and fall back on costlier, AI-proof ones like referrals, recruiters and prior experience. He contrasts this with his earlier argument that the junior-hiring decline predates ChatGPT. An accessible entry point to the paper for teaching or discussion.",
+    "shortDescription": "Deming explains Ramani & Zhang's signal-erosion argument: AI-polished applications push employers toward referrals, recruiters and experience.",
+    "category": "Talks & Videos",
+    "tags": [
+      "economics",
+      "AI",
+      "labor markets",
+      "hiring",
+      "video"
+    ],
+    "featured": false,
+    "type": "video",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "alvarez-buera-trachter-where-the-young-learn",
+    "title": "Where the Young Learn: AI and the Pipeline of Experts (NBER)",
+    "url": "https://www.nber.org/papers/w36166",
+    "author": "Fernando E. Alvarez, Francisco J. Buera, Nicholas Trachter",
+    "date": "2026-12",
+    "description": "Theory paper on the worry that AI displaces the junior work through which young workers become experts. In a vintage human capital model where experience is technology-specific and acquired only by doing junior work, AI is a technology of mature vintages, so cheaper AI keeps old technologies in use longer, steepens careers and raises lifetime earnings, as long as experience is not too substitutable for junior work. A single statistic, AI spending relative to labor income by technology, governs the effects.",
+    "shortDescription": "Vintage human capital model: cheaper AI raises, not erodes, the value of experience, unless experience is as substitutable for junior work as AI.",
+    "category": "Research Papers",
+    "tags": [
+      "economics",
+      "AI",
+      "human capital",
+      "labor markets",
+      "theory"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "brunnermeier-ai-brave-new-world-finance",
+    "title": "Artificial Intelligence and the Brave New World in Finance (NBER)",
+    "url": "https://www.nber.org/papers/w36164",
+    "author": "Markus K. Brunnermeier",
+    "date": "2026-12",
+    "description": "Brunnermeier argues that agentic AI differs qualitatively from past innovations because it disrupts the trust in expert understanding that lets society share a common model of the world. The result is asymmetric understanding: AI agents learn how humans respond while humans cannot reliably anticipate the agents. He argues this can make prices less informationally efficient and weaken central banks' position, and calls for segmented markets with a human fallback, simpler and more robust policy rules, and less strategic ambiguity.",
+    "shortDescription": "Agentic AI creates asymmetric understanding, making prices less informative and handicapping central banks; Brunnermeier proposes policy responses.",
+    "category": "Research Papers",
+    "tags": [
+      "economics",
+      "AI",
+      "finance",
+      "central banking",
+      "AI agents"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "campos-et-al-teacher-facing-genai-k12",
+    "title": "The Effects of Teacher-Facing Generative AI: National K-12 Evidence (NBER)",
+    "url": "https://www.nber.org/papers/w36146",
+    "author": "Christopher Campos, Eric Chyn, Ryan Lee, John Singleton",
+    "date": "2026-12",
+    "description": "First nationwide evidence on how school-district adoption of teacher-facing AI platforms affects student achievement. Linking newly collected procurement records to school-level test scores in a staggered difference-in-differences design, the authors find gains in math and English that reach 0.066 SD after two years, and 0.136 SD in middle schools. A principal survey and platform records point to more differentiated instruction and more AI training as mechanisms. A useful empirical template for studying AI adoption in public services.",
+    "shortDescription": "Staggered DiD on national procurement data: district adoption of teacher-facing AI raises math and ELA scores by 0.066 SD after two years.",
+    "category": "Research Papers",
+    "tags": [
+      "economics",
+      "AI",
+      "education",
+      "difference-in-differences",
+      "causal inference"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "huang-et-al-money-cannot-buy-compute-llm-market",
+    "title": "When Money Cannot Buy Compute: Model Design, Competition and Subsidies in the LLM Market (arXiv)",
+    "url": "https://arxiv.org/abs/2612.28958",
+    "author": "Difang Huang, Shuo Jiang, Boyao Wu, Xiaoyue Xu",
+    "date": "2026-12-17",
+    "description": "Industrial-organization model of the LLM market in which developers choose model size and training data under compute constraints, then compete on API prices while independent hosts serve open-weight models at cost. A subsidy changes a constrained developer's models only once it covers the gap between the price of extra compute and its value to that developer, a gap market data cannot reveal. Calibrated on 244 API products, the model is used to evaluate compute caps, subsidies and efficiency gains for Chinese developers.",
+    "shortDescription": "IO model of LLM developers under compute caps, calibrated on 244 API products: subsidies only bite once they cover the shadow value of compute.",
+    "category": "Research Papers",
+    "tags": [
+      "economics",
+      "LLM",
+      "industrial organization",
+      "compute",
+      "industrial policy"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
   }
 ]
