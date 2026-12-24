@@ -8757,5 +8757,89 @@
     "type": "paper",
     "internal": false,
     "highlight": false
+  },
+  {
+    "id": "klotz-kranz-et-al-blinded-ai-agents-replications",
+    "title": "Replications and specification range analyses with selectively blinded AI agents (arXiv)",
+    "url": "https://arxiv.org/abs/2612.38654",
+    "author": "Philipp Klotz, Sebastian Kranz, Simon Maier, Alexander Rieber, Dennis Steinle",
+    "date": "2026-12-23",
+    "description": "AI agents reanalyze 166 social and behavioral science studies given only the hypothesis and data, running neutral, supporting and contradicting analyses for each. Supporting runs nearly always find significance while contradicting runs overturn almost every published result, and agents shown the original article drift toward its estimates. The authors argue conventional reanalyses may overstate robustness and that analysts, human or AI, should be blinded to prior results. Useful for anyone using agents for replication or robustness work.",
+    "shortDescription": "AI agents reanalyze 166 studies from data alone: specification search swings results both ways, and seeing the original paper anchors estimates.",
+    "category": "Research Papers",
+    "tags": [
+      "economics",
+      "AI agents",
+      "replication",
+      "research methods",
+      "metascience"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "backus-bergemann-et-al-ai-negotiators-ebay",
+    "title": "AI Negotiators on eBay: Market Data versus General Intelligence (arXiv)",
+    "url": "https://arxiv.org/abs/2612.31168",
+    "author": "Matt Backus, Dirk Bergemann, Soheil Ghili, Jianliang He, Xinyang Hu, Ralvi Isufaj, Nitzan Mekel-Bobrov, Alex Nus, Bruce Wen, Zhuoran Yang",
+    "date": "2026-12-18",
+    "description": "Builds AI negotiators for eBay Best Offer by fine-tuning a language model on millions of buyer-seller negotiations into a market \"clone\", then uses it to estimate reservation prices and benchmark agents. Frontier LLMs out-negotiate the human traders they face, but a small 4B-parameter model trained with reinforcement learning on the clone beats both as a seller, winning on price rather than deal volume. The authors argue negotiation skill may become cheap while private market data keeps earning rents.",
+    "shortDescription": "On eBay, frontier LLMs out-negotiate humans, but a small RL model trained on a market-data clone beats both: data, not general intelligence, earns rents.",
+    "category": "Research Papers",
+    "tags": [
+      "economics",
+      "LLM",
+      "AI agents",
+      "bargaining",
+      "market design"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "lichtinger-hosseini-imas-moll-ai-distribution-prosperity",
+    "title": "AI and the Distribution of Prosperity: A Unified Framework for Understanding How Technology Shapes Inequality (arXiv)",
+    "url": "https://arxiv.org/abs/2612.29597",
+    "author": "Guy Lichtinger, Seyed M. Hosseini, Alex Imas, Benjamin Moll",
+    "date": "2026-12-17",
+    "description": "A framework paper decomposing inequality into labor-income concentration, capital-income concentration and the capital-labor split, then tracing how AI moves each through direct production effects, the division of productivity gains among AI suppliers, adopters, workers and consumers, and economy-wide demand effects. For each channel it identifies what governs direction and size, reviews the evidence, and proposes indicators for tracking whether gains are concentrating or being shared.",
+    "shortDescription": "Imas, Moll and coauthors map the channels through which AI could concentrate or spread income, with evidence and indicators to track for each.",
+    "category": "Research Papers",
+    "tags": [
+      "economics",
+      "AI",
+      "inequality",
+      "labor",
+      "macroeconomics"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "machacek-et-al-ai-agents-occupational-regulation-data",
+    "title": "Automated Collection of Data on Occupational Regulation Using AI Agents (arXiv)",
+    "url": "https://arxiv.org/abs/2612.33717",
+    "author": "Vít Macháček, Karolína Hájková, Štěpán Růt",
+    "date": "2026-12-20",
+    "description": "Uses AI agents searching the web in each country's language to build a dataset on entry regulation for 53 professions across 48 jurisdictions (2,544 profession-country pairs), covering licensing, qualification requirements and reserved activities with legislative references. Against a manually verified reference set the tool answered 90% of questions correctly. A practical example of agent-based data collection for policy research, with the dataset released on Zenodo.",
+    "shortDescription": "AI agents compile occupational-licensing rules for 53 professions in 48 jurisdictions, scoring 90% against a hand-verified benchmark; data on Zenodo.",
+    "category": "Research Papers",
+    "tags": [
+      "economics",
+      "AI agents",
+      "data collection",
+      "regulation",
+      "labor"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
   }
 ]
