@@ -8841,5 +8841,91 @@
     "type": "paper",
     "internal": false,
     "highlight": false
+  },
+  {
+    "id": "leigh-rethinking-economic-foundations-ai-world",
+    "title": "Rethinking Economic Foundations in an AI World (IZA)",
+    "url": "https://docs.iza.org/dp19151.pdf",
+    "author": "Andrew Leigh",
+    "date": "2026-12",
+    "description": "IZA discussion paper adapted from the 2026 Ted Evans Lecture. Leigh argues AI is not only a productivity shock but an informational shock that weakens signals economists use to interpret behaviour, altering the link between observable outcomes and underlying constructs across production, labour markets, human capital, contracting, expertise, welfare, innovation and trade. Useful for economists thinking about which existing models need new applications and which research questions AI opens up.",
+    "shortDescription": "Leigh argues AI is an informational shock that weakens the signals economists rely on, from labour markets to welfare, and maps new research questions.",
+    "category": "Research Papers",
+    "tags": [
+      "economics",
+      "AI",
+      "economic theory",
+      "labor",
+      "measurement"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "quera-bofarull-farmer-economic-world-models",
+    "title": "A Scalable Architecture for Learning Economic World Models (arXiv)",
+    "url": "https://arxiv.org/abs/2612.31123",
+    "author": "Arnau Quera-Bofarull, Sebastian Towers, Sophia Davies, Maarten Scholl, José Moran, François Lafond, Luca Mungo, Anton Pichler, Dan Eichelsdoerfer, Eric Beinhocker, J. Doyne Farmer",
+    "date": "2026-12-18",
+    "description": "Proposes a methodology for building economic world models that scale with computation: an ontology of economic entities, a perception layer linking it to data, a library of mechanisms such as market-clearing and behavioural models, simulators assembled from that library, and inference engines trained on simulations. The authors frame it against decades of stagnant macro forecast accuracy, report progress on electricity markets, and sketch a path toward a model of the global economy.",
+    "shortDescription": "Farmer, Beinhocker and coauthors propose a scalable AI architecture of ontologies, simulators and inference engines for learning economic world models.",
+    "category": "Research Papers",
+    "tags": [
+      "economics",
+      "AI",
+      "machine learning",
+      "agent-based models",
+      "forecasting",
+      "methodology"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "camacho-pelaez-missing-first-rung-young-workers",
+    "title": "The Missing First Rung: Young Workers in AI-Exposed Occupations Before and After ChatGPT (arXiv)",
+    "url": "https://arxiv.org/abs/2612.39375",
+    "author": "Leonardo Camacho Peláez",
+    "date": "2026-12-23",
+    "description": "Uses public data on 294 occupations from 2014 to 2025 to ask whether young workers have lost ground where AI is used. In the most AI-using occupations the ratio of workers aged 20-24 to those aged 35-44 is about 20% below 2014-19 levels, versus about 6% where AI use is unmeasured, with no clear pattern for older groups. Much of the decline predates ChatGPT, and the author is explicit that the data cannot separate AI from remote work or other causes; proposes 2026 indicators to track.",
+    "shortDescription": "Young-worker shares fell most in AI-using occupations, but much of the drop predates ChatGPT; a careful look at what the data can and can't show.",
+    "category": "Research Papers",
+    "tags": [
+      "economics",
+      "AI",
+      "labor",
+      "entry-level workers",
+      "generative AI"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "yan-du-jaques-accidental-ai-cartel-llm-collusion",
+    "title": "The Accidental AI Cartel: Toward Behavioral Foundations of LLM Collusion (arXiv)",
+    "url": "https://arxiv.org/abs/2612.34046",
+    "author": "Tom Yan, Simon Du, Natasha Jaques",
+    "date": "2026-12-21",
+    "description": "Uses auctions as a testbed for collusion among LLM agents. Outcomes are often collusive, though sub-optimally so, and inter-model communication is a key factor: a single text message between models can unlock near-optimal collusion. The paper analyses the coordination strategies LLMs use, explores mitigation and detection, discusses theoretical limits on detection, and argues for continuous behavioural assessment of multi-LLM systems. Relevant for IO and competition-policy economists.",
+    "shortDescription": "LLM agents in auctions often collude, and one text message between models can unlock near-optimal collusion; detection and mitigation discussed.",
+    "category": "Research Papers",
+    "tags": [
+      "economics",
+      "LLM",
+      "AI agents",
+      "algorithmic collusion",
+      "auctions",
+      "competition policy"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
   }
 ]
