@@ -9201,5 +9201,26 @@
     "type": "paper",
     "internal": false,
     "highlight": false
+  },
+  {
+    "id": "fred-mcp-connector-official",
+    "title": "FRED MCP Connector: Connect AI Assistants to FRED Data",
+    "url": "https://fred.stlouisfed.org/help/data/connecting-fred-to-ai-services/FRED-MCP-Connector",
+    "author": "Federal Reserve Bank of St. Louis",
+    "date": "2026-10",
+    "description": "The St. Louis Fed's official, free MCP server for FRED. It lets an AI assistant search for series, read metadata, retrieve observations with transformations or frequency changes, produce CSV or JSON downloads, and graph up to five series. No API key is needed, but it requires its own account, separate from a FRED login. The page warns that data are revised and AI analysis can contain mistakes, and points to ALFRED for older vintages.",
+    "shortDescription": "The St. Louis Fed's free official MCP server lets AI assistants search FRED, pull series and metadata, make graphs and export CSV or JSON.",
+    "category": "AI Tools for Research",
+    "tags": [
+      "MCP",
+      "FRED",
+      "data",
+      "macroeconomics",
+      "AI agents"
+    ],
+    "featured": false,
+    "type": "tool",
+    "internal": false,
+    "highlight": false
   }
 ]
