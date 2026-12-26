@@ -8927,5 +8927,279 @@
     "type": "paper",
     "internal": false,
     "highlight": false
+  },
+  {
+    "id": "goldsmith-pinkham-published-ai-papers-arrived",
+    "title": "Published AI economics papers have arrived",
+    "url": "https://paulgp.substack.com/p/published-ai-economics-papers-have",
+    "author": "Paul Goldsmith-Pinkham",
+    "date": "2026-12-22",
+    "description": "Runs article introductions from a wide sample of economics and finance journals through the Pangram AI detector. Mostly-AI introductions go from zero in 2022-23 to 20% of articles across journals in 2026, or 39% weighted by volume, concentrated in lower-ranked, high-volume outlets and nearly absent from the top 25. Goldsmith-Pinkham revises his earlier view that the flood had not arrived, and notes that long publication lags may be hiding it at top journals.",
+    "shortDescription": "AI-detector data across economics journals: 20% of 2026 articles have mostly-AI introductions, concentrated in lower-ranked, high-volume outlets.",
+    "category": "Commentary & Analysis",
+    "tags": [
+      "economics",
+      "LLM",
+      "academic publishing",
+      "AI writing",
+      "data"
+    ],
+    "featured": false,
+    "type": "article",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "goldsmith-pinkham-ai-papers-citing-differently",
+    "title": "AI-written economics papers are citing papers very differently",
+    "url": "https://paulgp.substack.com/p/ai-written-economics-papers-are-citing",
+    "author": "Paul Goldsmith-Pinkham",
+    "date": "2026-12-23",
+    "description": "Compares the reference lists of AI-written and human-written 2026 economics papers. In journals, 23% of an AI-written paper's references go to the top 0.1% most-cited work, against 13% for human-written papers, and the tilt also appears in arXiv and NBER working papers. It grows with the share of AI text and mostly survives controls for authors' past citing habits. The author reads it as an amplified Matthew effect, with implications for citation-based evaluation.",
+    "shortDescription": "AI-written economics papers send 23% of references to the top 0.1% most-cited work, versus 13% for human-written ones: a magnified Matthew effect.",
+    "category": "Commentary & Analysis",
+    "tags": [
+      "economics",
+      "LLM",
+      "citations",
+      "academic publishing",
+      "AI writing"
+    ],
+    "featured": false,
+    "type": "article",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "gans-ongoing-experiment-accelerating-research",
+    "title": "My ongoing experiment in accelerating research with AI",
+    "url": "https://joshuagans.substack.com/p/my-ongoing-experiment-in-accelerating",
+    "author": "Joshua Gans",
+    "date": "2026-12-23",
+    "description": "A two-year progress report on doing economic theory AI-first. Gans finds that AI has not yet shortened the path from idea to publication: cheap execution tempted him into weaker ideas, referees disliked AI prose, and pre-empting every objection produced bloated 'Frankenstein' papers. He now aims for shorter, focused papers, and sees more promise in recent models' help with problem generation and proof strategies.",
+    "shortDescription": "Two years into AI-first theory research, Gans finds no faster publication yet, and explains why shorter papers beat AI-bloated 'Frankenstein' ones.",
+    "category": "Commentary & Analysis",
+    "tags": [
+      "economics",
+      "LLM",
+      "research workflow",
+      "economic theory",
+      "peer review"
+    ],
+    "featured": false,
+    "type": "article",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "little-positive-vision-ai-peer-review",
+    "title": "A positive vision for AI and peer review",
+    "url": "https://freesystems.substack.com/p/ai-and-peer-review",
+    "author": "Andrew Little",
+    "date": "2026-12-23",
+    "description": "An associate editor at the American Journal of Political Science argues that journals should let LLMs audit technical soundness while humans judge contribution. He draws on AMICUS, a checklist-based system built with Tak-Huen Chau for empirical methods used in political science and economics, which flagged a median of 12 issues per paper in the top three political science journals. Also covers when to run AI checks and how authors might game them.",
+    "shortDescription": "A journal editor argues LLMs should audit papers' technical soundness while humans judge contribution, with evidence from the AMICUS checking system.",
+    "category": "Commentary & Analysis",
+    "tags": [
+      "LLM",
+      "peer review",
+      "academic publishing",
+      "social science",
+      "research quality"
+    ],
+    "featured": false,
+    "type": "article",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "indeed-hiring-lab-two-workforces-one-year-later",
+    "title": "Two Workforces, One Year Later: AI Use Is Spreading, So Are Expectations and Concerns",
+    "url": "https://hiringlab.indeed.com/2026/12/22/ai-use-is-spreading-so-are-expectations-and-concerns/",
+    "author": "Abby Hiller & Yusuke Aoki",
+    "date": "2026-12-22",
+    "description": "Second-year results from Indeed's Workforce Insights Survey of around 80,000 people in eight countries. The share of employed workers using AI at work at least a few times a month rose from 44% to 53% between 2025 and 2026, with gains in every country. Gaps by location, gender and age narrowed, while those by education and occupation widened. More than half of AI users say they have not received enough training.",
+    "shortDescription": "Indeed's eight-country survey: regular AI use at work rose from 44% to 53% in a year, while education and occupation gaps widened.",
+    "category": "Commentary & Analysis",
+    "tags": [
+      "AI adoption",
+      "labor",
+      "survey",
+      "statistics",
+      "cross-country"
+    ],
+    "featured": false,
+    "type": "article",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "ramp-ai-index-tracker",
+    "title": "Ramp AI Index",
+    "url": "https://ramp.com/data/ai-index",
+    "author": "Ramp Economics Lab",
+    "date": "2026-12",
+    "description": "Monthly tracker of AI adoption and spending by American businesses, built from transaction data on more than 100,000 firms using Ramp. Breaks adoption down by AI vendor and sector, and reports AI spend per employee. The series can be accessed through FRED as well as Claude and ChatGPT connectors, which makes it easy to pull into a project. Covers firms on Ramp's platform, so it is not a representative sample of US businesses.",
+    "shortDescription": "Monthly tracker of business AI adoption and spend by vendor and sector, from 100,000+ firms' transactions; also available through FRED.",
+    "category": "AI Tools for Research",
+    "tags": [
+      "AI adoption",
+      "firms",
+      "dashboard",
+      "data",
+      "statistics"
+    ],
+    "featured": false,
+    "type": "tool",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "overleaf-connect-ai-agent",
+    "title": "Connect your AI agent to Overleaf",
+    "url": "https://www.overleaf.com/blog/connect-your-ai-agent-to-overleaf",
+    "author": "Overleaf",
+    "date": "2026-12-08",
+    "description": "Overleaf's official connector for Claude, ChatGPT and Antigravity. An agent can read, create and edit files in projects you own, start new projects, and compile to check its own work, with sign-in through Overleaf instead of pasted access tokens. It cannot delete or share projects or read version history. At launch it covers individual Student, Standard and Professional plans, not free accounts, group plans or projects owned by others.",
+    "shortDescription": "Official Overleaf connector lets Claude, ChatGPT or Antigravity edit and compile your LaTeX projects directly, with limits on what agents can touch.",
+    "category": "AI Tools for Research",
+    "tags": [
+      "LaTeX",
+      "AI agents",
+      "writing",
+      "Claude",
+      "ChatGPT"
+    ],
+    "featured": false,
+    "type": "tool",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "dofile-stata-syntax-browser-mcp",
+    "title": "dofile: run Stata-syntax do-files in your browser",
+    "url": "https://dofile.dev/",
+    "author": null,
+    "date": "2026-12-25",
+    "description": "Open-source interpreter that runs Stata-syntax do-files without a Stata licence, in the browser or from the command line. An MCP server lets agents such as Claude Code run do-files and read stored results as JSON instead of parsing logs. Built on the OpenDTA engine; it reads and writes .dta files, fits common estimators and draws graphs. Still a pre-release, and not every Stata command is supported, so check the command list first.",
+    "shortDescription": "Open-source, licence-free runner for Stata-syntax do-files in the browser or command line, with an MCP server so AI agents can run them. Pre-release.",
+    "category": "AI Tools for Research",
+    "tags": [
+      "Stata",
+      "MCP",
+      "AI agents",
+      "open source",
+      "econometrics"
+    ],
+    "featured": false,
+    "type": "tool",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "econ-paper-review-skill-han",
+    "title": "Econ Paper Review Skill",
+    "url": "https://github.com/hanlulong/econ-paper-review-skill",
+    "author": "Lu Han",
+    "date": "2026-12-25",
+    "description": "Agent skill for Claude Code and Codex that writes a referee report on an economics paper before submission. It checks identification, tables, proofs, numbers, references and writing, quotes the passage behind each comment, and produces a PDF report plus a prioritised revision plan without rewriting the paper. The repo includes a full sample review of a demonstration manuscript. Free for noncommercial use; the author advises checking its claims before acting on them.",
+    "shortDescription": "Claude Code and Codex skill that produces a referee report and revision plan for an economics paper, with a full sample review in the repo.",
+    "category": "AI Tools for Research",
+    "tags": [
+      "economics",
+      "agent skill",
+      "peer review",
+      "Claude Code",
+      "Codex"
+    ],
+    "featured": false,
+    "type": "tool",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "wang-rozelle-causal-inference-ai-agents",
+    "title": "Causal Inference with AI Agents: Empirical Analysis in Python with StatsPAI",
+    "url": "https://brycewang-stanford.github.io/statspai-book/",
+    "author": "Bryce Wang & Scott Rozelle",
+    "date": "2026-12",
+    "description": "Free online book that teaches causal inference while directing coding agents such as Claude Code and Codex and auditing their work. Chapters set each design against a randomised benchmark, with code in Python, Stata and R and a look at how agents go wrong; course plans, slides and homework are included. AI agents drafted the text, which the authors checked and revised. The authors say no outside expert has reviewed it yet.",
+    "shortDescription": "Free online textbook on causal inference done with coding agents, with Python, Stata and R code, course plans and slides. Not yet externally reviewed.",
+    "category": "Courses & Learning",
+    "tags": [
+      "causal inference",
+      "econometrics",
+      "AI agents",
+      "Python",
+      "Stata",
+      "R"
+    ],
+    "featured": false,
+    "type": "course",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "anthropic-social-science-rct-coding-agents",
+    "title": "Can coding agents accelerate social science?",
+    "url": "https://www.anthropic.com/research/social-science-rct",
+    "author": "Thomas Lyttelton, Maxim Massenkoff, Nathan Wilmers",
+    "date": "2026-12-07",
+    "description": "Reports a preregistered randomised trial that gave 400 quantitative social scientists two months of Claude Code, with 560 controls. After six months the treated group had started 14% more empirical projects, but had not submitted or posted more papers, and an automated grader found no quality difference. Participants named data availability and writing, not coding, as the main barriers. The study was run with Anthropic, which provided the accounts.",
+    "shortDescription": "RCT giving 400 social scientists Claude Code: 14% more projects started, but no gain in papers or graded quality after six months.",
+    "category": "Commentary & Analysis",
+    "tags": [
+      "Claude Code",
+      "RCT",
+      "research productivity",
+      "social science",
+      "AI agents"
+    ],
+    "featured": false,
+    "type": "article",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "dominitz-manski-mind-understanding-gap",
+    "title": "Mind the Understanding Gap: Use Theory when Asking Agentic LLMs to Extrapolate (arXiv)",
+    "url": "https://arxiv.org/abs/2612.31714",
+    "author": "Jeff Dominitz, Charles F. Manski",
+    "date": "2026-12-18",
+    "description": "Argues that asking an LLM to extrapolate is an identification problem, not a matter of statistical imprecision. A case study shows the danger of querying a modern agentic LLM without theory, then finds that the same model extrapolates remarkably well once given the relevant theory. The authors are more optimistic than in their earlier 2026 paper, and conjecture that such models could outperform historical human practice on missing-data problems if trained to do so.",
+    "shortDescription": "Dominitz and Manski show an agentic LLM extrapolates badly without theory and remarkably well with it: extrapolation is an identification problem.",
+    "category": "Research Papers",
+    "tags": [
+      "econometrics",
+      "LLM",
+      "AI agents",
+      "identification",
+      "methodology"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "gao-mao-yan-ai-generated-regressors-twfe",
+    "title": "AI-Generated Regressors in Two-Way Fixed Effects Panels: Validation-Based Estimation and Inference (arXiv)",
+    "url": "https://arxiv.org/abs/2612.33933",
+    "author": "Jiti Gao, Yufeng Mao, Yayi Yan",
+    "date": "2026-12-21",
+    "description": "Tackles the bias that arises when regressors built by generative AI from unstructured data enter two-way fixed effects panels. The authors propose validating the true regressor on random rectangles of two individuals and two dates, using the AI proxy as a control variate, and derive valid HAC inference. In an application to US stock returns, the next-month predictability of AI-measured news sentiment disappears after validation.",
+    "shortDescription": "A validation design for using AI-generated regressors in two-way fixed effects panels; one news-sentiment return result vanishes once validated.",
+    "category": "Research Papers",
+    "tags": [
+      "econometrics",
+      "generative AI",
+      "measurement error",
+      "panel data",
+      "methodology"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
   }
 ]
