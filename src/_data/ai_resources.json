@@ -9222,5 +9222,148 @@
     "type": "tool",
     "internal": false,
     "highlight": false
+  },
+  {
+    "id": "bls-ai-exposure-categories",
+    "title": "Super Intelligence (SI) exposure categories",
+    "url": "https://www.bls.gov/emp/publications/ai-exposure-categories.htm",
+    "author": "U.S. Bureau of Labor Statistics",
+    "date": "2026-11-30",
+    "description": "BLS sorts 831 detailed occupations into four relative AI exposure categories, from low to very high, in a downloadable file that also carries its 2025–35 employment projections. The page calls AI \"Super Intelligence (SI)\". The categories combine three theoretical exposure measures with observed usage of Claude and Copilot. BLS stresses that they are relative rankings, not forecasts of job losses, wages or adoption.",
+    "shortDescription": "BLS file rating 831 occupations by relative AI exposure, combining theoretical and observed-usage measures and paired with its 2025–35 projections.",
+    "category": "AI Tools for Research",
+    "tags": [
+      "dataset",
+      "AI exposure",
+      "labor markets",
+      "occupations",
+      "BLS"
+    ],
+    "featured": false,
+    "type": "tool",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "anthropic-economic-index-data-december-2026",
+    "title": "Anthropic Economic Index data release: December 2026",
+    "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+    "author": "Anthropic",
+    "date": "2026-12-15",
+    "description": "Starts a monthly release of Anthropic Economic Index data, downloadable from Hugging Face or the Index website. This first release runs through October 2026, with Chat series going back to April 2024 and API and Claude Code data from April 2026. The page documents changes to sampling, classification and geography, and advises treating the series as a fresh baseline rather than a continuation of figures in past reports.",
+    "shortDescription": "The Economic Index moves to monthly downloadable data on Claude usage by task, occupation and country, with Chat series back to April 2024.",
+    "category": "AI Tools for Research",
+    "tags": [
+      "dataset",
+      "AI usage",
+      "labor markets",
+      "Anthropic",
+      "time series"
+    ],
+    "featured": false,
+    "type": "tool",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "frds-research-project-workspace",
+    "title": "frds: a desktop workspace for empirical research projects",
+    "url": "https://frds.io/",
+    "author": "Mingze Gao",
+    "date": null,
+    "description": "Desktop app that links every dataset, script, table and draft in an empirical project, tracing results back to raw data across Stata, Python, R, SQL, Julia and LaTeX. It flags outputs older than the code that made them and lists what an AI agent such as Claude Code or Codex changed in a session. Agents can query the same lineage through a local, read-only MCP server. The Lite edition is free and open source; a paid Pro edition adds plugins.",
+    "shortDescription": "Free desktop app that traces tables back to raw data across Stata, R and Python, and shows what an AI agent changed or left out of date.",
+    "category": "AI Tools for Research",
+    "tags": [
+      "reproducibility",
+      "Stata",
+      "MCP",
+      "AI agents",
+      "data management"
+    ],
+    "featured": false,
+    "type": "tool",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "tay-academic-search-mcp-servers",
+    "title": "Not all academic search MCP servers are created equal: Comparing Undermind, Consensus and Scite",
+    "url": "https://aarontay.substack.com/p/not-all-academic-search-mcp-servers",
+    "author": "Aaron Tay",
+    "date": "2026-12-10",
+    "description": "Technical comparison of three MCP servers that connect AI assistants to academic search: what tools each exposes, how each reads full text, and how vendors embed instructions for the calling model. In a small one-topic experiment with provisional LLM grading, basic searches were reproducible, while deep research runs returned noticeably different papers each time. Useful before relying on an agent for a literature review.",
+    "shortDescription": "Hands-on comparison of the Undermind, Consensus and Scite MCP servers, with a small test of how stable their literature searches are.",
+    "category": "Commentary & Analysis",
+    "tags": [
+      "literature review",
+      "MCP",
+      "AI search",
+      "research tools"
+    ],
+    "featured": false,
+    "type": "article",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "ifc-ai-readiness-central-banks-2026",
+    "title": "AI readiness in central banks (IFC Report No 19)",
+    "url": "https://www.bis.org/publications/ifc-report-19-ai-readiness-central-banks",
+    "author": "Rafael Schmidt, Olivier Sirello, Bruno Tissot, Juan Pablo Cova",
+    "date": "2026-10-28",
+    "description": "Results of the Irving Fisher Committee's 2026 survey on how prepared central banks are to use AI, following up its 2024 survey. More applications are in production, budgets are rising and governance has advanced, but expectations about impact are uneven and cost, dependence on a few providers, security and skills remain concerns. A useful reference for economists working in or with central banks and statistical agencies.",
+    "shortDescription": "A 2026 survey of central banks finds more AI in production and stronger governance, but persistent worries over cost, skills and provider dependence.",
+    "category": "Commentary & Analysis",
+    "tags": [
+      "central banks",
+      "AI adoption",
+      "survey",
+      "governance"
+    ],
+    "featured": false,
+    "type": "report",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "cunningham-behind-ai-citation-patterns",
+    "title": "What’s behind AI citation patterns",
+    "url": "https://causalinf.substack.com/p/whats-behind-ai-citation-patterns",
+    "author": "Scott Cunningham",
+    "date": "2026-12-24",
+    "description": "Responds to Paul Goldsmith-Pinkham's evidence that AI-written economics papers cite differently. Cunningham asks who is behind the shift: incumbent researchers polishing their prose, or new entrants such as time-constrained faculty and non-native English speakers. He proposes NBER papers as a first test of the incumbent margin, and argues that the answer matters for how much stigma AI-assisted writing deserves. Explicitly speculative.",
+    "shortDescription": "Are AI-style citation patterns driven by incumbents polishing prose or by new entrants to research? Cunningham on why the mix matters.",
+    "category": "Commentary & Analysis",
+    "tags": [
+      "AI writing",
+      "citations",
+      "economics profession",
+      "publishing"
+    ],
+    "featured": false,
+    "type": "article",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "scheidegger-surbek-deep-learning-dynamic-models",
+    "title": "Kritik der Neuronalen Vernunft - Pathologies and Remedies in Deep Learning for Dynamic Economic Models (arXiv)",
+    "url": "https://arxiv.org/abs/2612.39990",
+    "author": "Simon Scheidegger, Oliver Surbek",
+    "date": "2026-12-23",
+    "description": "Shows how to check and repair neural-network solutions of dynamic economic models. Small Euler errors can hide suboptimal allocations, missed binding constraints and misplaced long-run levels, and can bias structural estimates. The authors build constraints into the network, train by nonlinear least squares and add a Newton step that also estimates the error it removes, demonstrating each fix in a DSGE model with irreversible investment.",
+    "shortDescription": "Small Euler errors can mask wrong answers when neural networks solve dynamic models; the authors offer checks and repairs, shown in a DSGE model.",
+    "category": "Research Papers",
+    "tags": [
+      "deep learning",
+      "DSGE",
+      "computational economics",
+      "methodology"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
   }
 ]
