@@ -9365,5 +9365,165 @@
     "type": "paper",
     "internal": false,
     "highlight": false
+  },
+  {
+    "id": "econ-slides-skill",
+    "title": "Econ Slides Skill",
+    "url": "https://github.com/hanlulong/econ-slides-skill",
+    "author": "Lu Han",
+    "date": "2026-12-26",
+    "description": "Agent skill for Claude Code and Codex that turns an economics paper into a Beamer talk, from a few minutes to a 90-minute seminar, or edits a deck you already have. It also drafts discussant slides and a timed speaker script, and checks the compiled PDF for problems. Version 0.5.1 improves updates to talks already given, flagging text that jumps between clicks and numbers the paper never prints.",
+    "shortDescription": "Agent skill that turns an economics paper into a Beamer talk, discussant slides or a timed script, and updates existing decks.",
+    "category": "AI Tools for Research",
+    "tags": [
+      "Claude Code",
+      "Codex",
+      "Beamer",
+      "presentations"
+    ],
+    "featured": false,
+    "type": "tool",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "driftcheck-stata",
+    "title": "driftcheck",
+    "url": "https://github.com/ericabooth/driftcheck-stata-public",
+    "author": "Eric A. Booth",
+    "date": "2026-12-27",
+    "description": "Stata command for projects that rely on LLM output, such as coded text, numbers extracted from documents or generated code. You save a small set of human-checked answers as a reference, and later runs are compared with it; the do-file stops when too many answers have changed. The documentation covers how many reference records to use and why a single rerun can mislead. Needs Stata 16 or newer with Python.",
+    "shortDescription": "Stata command that compares new LLM answers with a human-checked reference and stops the do-file when they drift.",
+    "category": "AI Tools for Research",
+    "tags": [
+      "Stata",
+      "LLM measurement",
+      "reproducibility",
+      "text as data"
+    ],
+    "featured": false,
+    "type": "tool",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "maplestats-mcp",
+    "title": "MapleStats MCP",
+    "url": "https://github.com/dsanchezp18/maplestats-mcp",
+    "author": "Daniel Sánchez Pazmiño",
+    "date": "2026-12-27",
+    "description": "Open-source MCP server that gives AI agents access to Canadian public data, including Statistics Canada tables, Census and public use microdata, the Bank of Canada, CMHC and government open-data portals, in English and French. Each figure comes with its citation, quality flags and licence, and most data calls can be returned as an R, Python, Stata or Julia script for rerunning without the agent. Version 0.10.0 adds new sources.",
+    "shortDescription": "MCP server for Canadian public data: StatCan, Bank of Canada, CMHC and more, with citations, quality flags and rerunnable scripts.",
+    "category": "AI Tools for Research",
+    "tags": [
+      "MCP",
+      "Canada",
+      "official statistics",
+      "data access"
+    ],
+    "featured": false,
+    "type": "tool",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "stanford-ai-economic-indicators-december-2026",
+    "title": "The AI Economic Indicators: Monthly update, December 2026",
+    "url": "https://digitaleconomy.stanford.edu/app/uploads/2026/12/AIEI_MU_Dec26.pdf",
+    "author": "Stanford Digital Economy Lab",
+    "date": "2026-12",
+    "description": "Short monthly brief on Stanford's AI indicator dashboards, with data through November 2026. It puts the value of generative AI to U.S. users at $213 billion a year, up 17% since July, and reports employment of 22- to 25-year-olds in the most AI-exposed jobs down 4.2% from a year earlier. It also notes that surveys disagree on whether AI use at work is rising. A quick way to get current numbers on adoption, jobs and consumer surplus.",
+    "shortDescription": "Stanford's December brief: AI worth $213B a year to U.S. users, early-career jobs still weak, and adoption surveys that disagree.",
+    "category": "Commentary & Analysis",
+    "tags": [
+      "AI adoption",
+      "labor market",
+      "consumer surplus",
+      "statistics"
+    ],
+    "featured": false,
+    "type": "report",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "golub-capabilities-replacement-power",
+    "title": "Capabilities, replacement, and power",
+    "url": "https://eigenthoughts.substack.com/p/capabilities-replacement-and-power",
+    "author": "Ben Golub",
+    "date": "2026-12-22",
+    "description": "Essay by an economist arguing that the question of AI replacing cognitive work is about power, not capability: who shapes the outcomes and who is merely subject to them. Golub contends that goals cannot be separated from the analytic work that implements them, so delegating social science and law to machines erodes human authority. He extends Roger Myerson's idea of moral-hazard rents to human thought.",
+    "shortDescription": "Golub argues that keeping humans in social science and law is a question of power, not of what AI is capable of.",
+    "category": "Commentary & Analysis",
+    "tags": [
+      "political economy",
+      "future of work",
+      "economics profession",
+      "governance"
+    ],
+    "featured": false,
+    "type": "article",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "markus-academy-ai-citations-economics",
+    "title": "AI and Citations in Economics",
+    "url": "https://markusacademy.substack.com/p/ai-and-citations-in-economics",
+    "author": "Markus' Academy, Markus Brunnermeier, Pablo Balsinde",
+    "date": "2026-12-24",
+    "description": "Uses OpenAlex data on 1.8 million economics and finance papers to show that citations are concentrating again on the most cited work, reversing a decline from 2017 to 2024. The rise is larger in working papers than in journals, strongest in topics that were already concentrated, and driven mainly by background citations. Complements Paul Goldsmith-Pinkham's paper-level evidence on AI-written papers with aggregate trends.",
+    "shortDescription": "OpenAlex data on 1.8 million papers show economics citations concentrating again on the most famous work, mostly as background cites.",
+    "category": "Commentary & Analysis",
+    "tags": [
+      "citations",
+      "AI writing",
+      "economics profession",
+      "OpenAlex"
+    ],
+    "featured": false,
+    "type": "article",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "tabarrok-ai-permitting-construction",
+    "title": "Why AI Permitting Isn’t Speeding Up Construction (Yet)",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/why-ai-permitting-isnt-speeding-up-construction-yet.html",
+    "author": "Alex Tabarrok",
+    "date": "2026-12-28",
+    "description": "Tests whether automated permitting shortens construction timelines, using California's solar permitting mandate and Austin's AI zoning pre-check. Adoption of the California software jumped at the mandate's population thresholds, but total waiting times did not measurably fall, and Austin's median permit times did not improve either. Tabarrok reads this as a weak-link problem: speeding up one step does little until the whole workflow is rebuilt.",
+    "shortDescription": "Permit data from California and Austin show automating one step did not cut total waits: a weak-link lesson for AI-driven growth.",
+    "category": "Commentary & Analysis",
+    "tags": [
+      "productivity",
+      "bottlenecks",
+      "AI adoption",
+      "housing"
+    ],
+    "featured": false,
+    "type": "article",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "bargain-lo-bue-research-output-ai",
+    "title": "Research Output in the Age of AI: Early Evidence from Economics and the Social Sciences (IZA)",
+    "url": "https://docs.iza.org/dp19189.pdf",
+    "author": "Olivier B. Bargain, Maria C. Lo Bue",
+    "date": "2026-12",
+    "description": "Tracks 36,935 working papers from 12 series and finds that economics output rose 18% in 2025–26, above its pre-2020 trend, with a sharp step in January 2026 after coding agents spread. Among researchers already publishing, output grew four times as fast at ten leading US universities as at other US institutions, and single authorship rebounded. Pandemic catch-up and papers about AI do not explain the rise.",
+    "shortDescription": "Working-paper output in economics rose 18% in 2025–26, with a step up after coding agents spread and larger gains at top US universities.",
+    "category": "Research Papers",
+    "tags": [
+      "economics profession",
+      "research productivity",
+      "coding agents",
+      "working papers"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
   }
 ]
