@@ -6900,27 +6900,6 @@
     "highlight": false
   },
   {
-    "id": "anthropic-ai-scientific-discovery-how-researchers-use-claude",
-    "title": "AI for Scientific Discovery: How Researchers Use Claude (Anthropic)",
-    "url": "https://www.anthropic.com/research/how-researchers-use-claude",
-    "author": "Johannes Hermle, Ben Jones, Lukas Althoff, Ryan Heller, Thomas Lyttelton, Carolyn Stein, Nathan Wilmers, Maxim Massenkoff, Peter McCrory",
-    "date": "2026-11-05",
-    "description": "Report from Anthropic's Economics team that classifies about 207,000 Claude and Claude Code research sessions by field and research task, and compares usage with researcher counts and time use. Data analysis and writing dominate, and use tracks a task-level AI capability score. Economics is used well above its researcher share and is the one relatively quantitative social science on Claude Code. Using an ideas production function, the authors estimate that wide adoption of current capabilities could free 27–52% of research time.",
-    "shortDescription": "Anthropic economists map 207k research sessions by field and task, and estimate that wide AI adoption could free 27–52% of researcher time.",
-    "category": "Research Papers",
-    "tags": [
-      "economics",
-      "LLM",
-      "Claude Code",
-      "science of science",
-      "research productivity"
-    ],
-    "featured": false,
-    "type": "report",
-    "internal": false,
-    "highlight": false
-  },
-  {
     "id": "sahm-ode-to-the-juniors",
     "title": "Ode to the Juniors",
     "url": "https://stayathomemacro.substack.com/p/ode-to-the-juniors",
