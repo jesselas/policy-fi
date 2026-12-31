@@ -9691,5 +9691,25 @@
     "type": "paper",
     "internal": false,
     "highlight": false
+  },
+  {
+    "id": "nber-ai-scientific-discovery-researchers-use-claude",
+    "title": "AI for Scientific Discovery: How Researchers Use Claude (NBER)",
+    "url": "https://www.nber.org/papers/w36184",
+    "author": "Johannes Hermle, Benjamin Jones, Lukas Althoff, Ryan Heller, Thomas Lyttelton, Carolyn Stein, Nathan Wilmers, Maxim N. Massenkoff, Peter McCrory",
+    "date": "2026-12",
+    "description": "Working-paper version of Anthropic's study of how scientists use AI, based on 207,000 Claude and Claude Code research sessions and a survey of 528 scientists. Researchers use Claude more for data analysis and writing than for generating ideas or gathering data, and usage closely follows a new measure of how well AI can perform each research task. A simple model finds the most room for acceleration in computer science and statistics, and less in chemistry and biology.",
+    "shortDescription": "NBER paper on 207,000 Claude research sessions and a survey of 528 scientists: where AI is used in research and where it could speed it up.",
+    "category": "Research Papers",
+    "tags": [
+      "economics",
+      "LLM",
+      "science of science",
+      "research productivity"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
   }
 ]
