@@ -9525,5 +9525,171 @@
     "type": "paper",
     "internal": false,
     "highlight": false
+  },
+  {
+    "id": "econ-agent-skills-weinert",
+    "title": "EconAgentSkills",
+    "url": "https://github.com/JonasWeinert/EconAgentSkills",
+    "author": "Jonas Weinert",
+    "date": "2026-05-05",
+    "description": "Ten open-source agent skills for econometrics research, covering data cleaning, regression in Stata, R and Python, paper writing, LaTeX tables, figures and Beamer slides. They build on the DIME Wiki's conventions and the modern DiD, IV and RDD literature. A shared policy tells the agent when to ask, when to use a default and flag it, and when to log an assumption. Works with Claude Code, Cursor and Codex.",
+    "shortDescription": "Ten agent skills for econometrics built on DIME conventions, with a policy for when the agent must ask, flag or document its choices.",
+    "category": "Coding with AI",
+    "tags": [
+      "economics",
+      "agent skills",
+      "econometrics",
+      "Stata",
+      "Claude Code"
+    ],
+    "featured": false,
+    "type": "tool",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "panjwani-will-ai-solve-economics-2027",
+    "title": "Will AI solve economics in 2027? (feat Alex Tabarrok)",
+    "url": "https://www.youtube.com/watch?v=uN2ZHIFCWmE",
+    "author": "Aniket Panjwani",
+    "date": "2026-12-28",
+    "description": "A 32-minute video that starts from an interview with Alex Tabarrok on how he uses ChatGPT, Claude and Codex in his own research, including having Codex run Stata. Panjwani then asks what has changed since: whether economists still need research assistants or need to read the code, what he does instead of reading his, and four checks for macro models built with AI. It closes on where economists can still be useful.",
+    "shortDescription": "Alex Tabarrok on using Codex and Claude in his research, then a look at RAs, reading code and what automating economics would take.",
+    "category": "Talks & Videos",
+    "tags": [
+      "economics",
+      "AI agents",
+      "research workflow",
+      "Codex",
+      "Stata"
+    ],
+    "featured": false,
+    "type": "video",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "barrios-skills",
+    "title": "Barrios Skills: Skills and MCP servers for empirical research",
+    "url": "https://github.com/Barrios88/barrios-skills",
+    "author": "John Barrios",
+    "date": "2026-12-19",
+    "description": "A curated, MIT-licensed collection of 46 core agent skills for economists and accountants. It spans Stata, R and Python econometrics, WRDS and SEC EDGAR data, literature review, refereeing, slides and LaTeX tables, and includes an MCP server that connects agents to WRDS. The December update added a Course Tutor skill for the companion course, Claude Code for Accounting Research. Most useful for empirical work in finance, accounting and applied micro.",
+    "shortDescription": "46 agent skills for empirical economics and accounting, plus an MCP server that connects AI agents to WRDS.",
+    "category": "Coding with AI",
+    "tags": [
+      "economics",
+      "accounting",
+      "agent skills",
+      "MCP",
+      "WRDS"
+    ],
+    "featured": false,
+    "type": "tool",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "us-gov-open-data-mcp",
+    "title": "US Government Open Data MCP",
+    "url": "https://github.com/lzinga/us-gov-open-data-mcp",
+    "author": "lzinga",
+    "date": "2026-12-22",
+    "description": "An open-source MCP server and TypeScript SDK that lets AI assistants query more than 40 US government data APIs, including FRED, BLS, BEA, Census, Treasury, EIA, SEC and USAspending. The December 2026 release adds Census geocoding and federal regulations from the eCFR, and checks SEC values against company filings. It suits researchers who want several official sources behind one connection. Some APIs need no key and the rest use free ones.",
+    "shortDescription": "One MCP server for 40+ US government data APIs, including FRED, BLS, BEA, Census and Treasury.",
+    "category": "AI Tools for Research",
+    "tags": [
+      "economics",
+      "MCP",
+      "government data",
+      "FRED",
+      "Census"
+    ],
+    "featured": false,
+    "type": "tool",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "auto-empirical-research-skills",
+    "title": "Auto-Empirical Research Skills (AERS)",
+    "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+    "author": "Bryce Wang",
+    "date": "2026-12",
+    "description": "A large library of agent skills for reproducible empirical social science, maintained at Stanford REAP. It gathers 79 collections with more than 1,100 skills, some built by the team and the rest from the community, covering identification, estimation, robustness checks, tables and submission. End-to-end pipelines are available for Stata, R and Python. A December 2026 addition audits a planned identification strategy against the data before estimation.",
+    "shortDescription": "Library of 1,100+ agent skills for empirical social science, with end-to-end Stata, R and Python pipelines.",
+    "category": "Coding with AI",
+    "tags": [
+      "economics",
+      "agent skills",
+      "causal inference",
+      "reproducibility",
+      "Stata"
+    ],
+    "featured": false,
+    "type": "tool",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "eckardt-geiecke-reach-of-ai-at-work",
+    "title": "The Reach of AI at Work: Evidence from Large-Scale US Worker Interviews (arXiv)",
+    "url": "https://arxiv.org/abs/2612.42986",
+    "author": "Dita Eckardt, Friedrich Geiecke",
+    "date": "2026-12-26",
+    "description": "Uses AI-led qualitative interviews at scale to measure which key tasks US workers do with AI, across all major occupational groups. AI use is widespread but shallow: more than half of workers use it for at most one tenth of their key tasks, and full automation is rare. Workers cite capability limits, physical tasks, human interaction and access restrictions as reasons for not using it. Also of interest as an example of AI interviewing as a survey method.",
+    "shortDescription": "AI-led interviews show more than half of US workers use AI for at most a tenth of their key tasks, and full automation is rare.",
+    "category": "Research Papers",
+    "tags": [
+      "economics",
+      "AI adoption",
+      "labor market",
+      "AI interviews",
+      "survey methods"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "causa-multi-agent-causal-analysis",
+    "title": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation (arXiv)",
+    "url": "https://arxiv.org/abs/2612.45560",
+    "author": "Xuan Chen, Shuo Wang, Yi Zhang, Wendy Jung, Rui Song, Hengrui Cai, Wei Zhang, Di Zeng, Vincent Gao",
+    "date": "2026-12-28",
+    "description": "Introduces CAUSA, a multi-agent system that turns a plain-language question into a causal report and refuses to estimate when the data cannot support identification. Deterministic code, not the LLM, makes every statistical decision, and a separate reviewer checks the analysis. On 628 labeled datasets the gate decides correctly 94.3% of the time, and the system recovers nine canonical published estimates within their confidence intervals.",
+    "shortDescription": "A multi-agent system for causal analysis that refuses to estimate when identification is not credible, tested on 628 datasets.",
+    "category": "Research Papers",
+    "tags": [
+      "causal inference",
+      "AI agents",
+      "econometrics",
+      "LLM"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "dou-goldstein-limits-of-ai-trading",
+    "title": "The Limits of AI Trading (NBER)",
+    "url": "https://www.nber.org/papers/w36170",
+    "author": "Winston Wei Dou, Itay Goldstein, Zigang Li, Liyan Yang",
+    "date": "2026-12",
+    "description": "Models financial markets where AI traders learn from realized profits through Q-learning while human traders reason about how prices form. The AI traders' average demand converges to the rational-expectations benchmark, yet that does not guarantee superior profits. Without private signals, they can underperform even naive humans, for example when supply volatility is high. Training alongside less sophisticated humans also makes the AI traders less sophisticated.",
+    "shortDescription": "AI traders that learn by Q-learning reach the rational-expectations benchmark on average, yet can still earn less than naive humans.",
+    "category": "Research Papers",
+    "tags": [
+      "finance",
+      "AI trading",
+      "reinforcement learning",
+      "market efficiency"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
   }
 ]
