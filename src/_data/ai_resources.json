@@ -9690,5 +9690,146 @@
     "type": "paper",
     "internal": false,
     "highlight": false
+  },
+  {
+    "id": "oecd-mcp-server-cyanheads",
+    "title": "OECD MCP Server",
+    "url": "https://github.com/cyanheads/oecd-mcp-server",
+    "author": "cyanheads",
+    "date": "2026-12-28",
+    "description": "Open-source MCP server that lets AI assistants search and query more than 1,500 OECD statistical datasets, covering national accounts, employment, trade, education and health. Large results can be staged and analysed with SQL. A public hosted endpoint needs no API key, so it can be added to Claude Code with one command. Version 0.9.0 adds a tool for reading a dataset's methodology notes and a check of data availability.",
+    "shortDescription": "Query 1,500+ OECD datasets from an AI assistant, with methodology notes, SQL on results and a hosted endpoint that needs no API key.",
+    "category": "AI Tools for Research",
+    "tags": [
+      "MCP",
+      "OECD",
+      "official statistics",
+      "data access"
+    ],
+    "featured": false,
+    "type": "tool",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "imf-mcp-server-cyanheads",
+    "title": "IMF MCP Server",
+    "url": "https://github.com/cyanheads/imf-mcp-server",
+    "author": "cyanheads",
+    "date": "2026-12-29",
+    "description": "Open-source MCP server giving AI assistants access to IMF macroeconomic data for 190 countries, including World Economic Outlook projections, balance of payments, consumer prices, exchange rates and national accounts. A bundled guide skill helps the assistant pick the right dataset, and no API key is needed for the hosted or self-hosted version. Version 0.7.0 adds IMF lending arrangements and indicator search across datasets.",
+    "shortDescription": "Query IMF data, including WEO projections, balance of payments and lending arrangements, from an AI assistant without an API key.",
+    "category": "AI Tools for Research",
+    "tags": [
+      "MCP",
+      "IMF",
+      "macroeconomics",
+      "data access"
+    ],
+    "featured": false,
+    "type": "tool",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "konczal-five-ways-ai-economic-policy",
+    "title": "Five Ways I've Pushed AI in Economic Policy This Year",
+    "url": "https://newsletter.mikekonczal.com/p/five-ways-ive-pushed-ai-in-economic",
+    "author": "Mike Konczal",
+    "date": "2026-12-28",
+    "description": "A policy economist's worked examples of using coding agents: replicating papers from public data, running the Federal Reserve's FRB/US model, building a custom inflation metric, and making visuals. The longest example is PROMPT, an open-source health insurance microsimulation built with groups of agents that review each other's work. Useful for its concrete setup advice and for comparing PROMPT's results with CBO estimates.",
+    "shortDescription": "Worked examples of AI agents in policy economics, from paper replication and FRB/US runs to an open-source health insurance model.",
+    "category": "Coding with AI",
+    "tags": [
+      "AI agents",
+      "replication",
+      "microsimulation",
+      "economic policy",
+      "workflow"
+    ],
+    "featured": false,
+    "type": "article",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "foss-ai-specific-knowledge",
+    "title": "AI and the Changing Economics of Specific Knowledge",
+    "url": "https://nicolaijfoss.substack.com/p/ai-and-the-changing-economics-of",
+    "author": "Nicolai J Foss",
+    "date": "2026-12-29",
+    "description": "Essay applying Jensen and Meckling's distinction between specific and general knowledge to firms that use AI to capture what experienced workers know. Foss argues that cheaper knowledge transfer can favour centralization or decentralization, depending on the setting. It also weakens employees' bargaining power, so firms may need to compensate workers for the knowledge they contribute to AI systems.",
+    "shortDescription": "What happens to decision rights and worker bargaining power when AI makes know-how cheaper to transfer, seen through organizational economics.",
+    "category": "Commentary & Analysis",
+    "tags": [
+      "organizational economics",
+      "knowledge",
+      "bargaining power",
+      "future of work"
+    ],
+    "featured": false,
+    "type": "article",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "taylor-am-i-an-ai-editor",
+    "title": "Am I an AI? Reflections of an Editor",
+    "url": "https://conversableeconomist.com/2026/12/31/am-i-an-ai-reflections-of-an-editor/",
+    "author": "Timothy Taylor",
+    "date": "2026-12-31",
+    "description": "The managing editor of the Journal of Economic Perspectives reflects on AI in academic writing after 40 years of editing first drafts. Taylor notes that authors have always relied on outside editing, and finds current AI tools good at checking citations but weak on organization, balance and what readers need. Drawing on Terence Tao and Joshua Gans, he warns that cheap generation is producing far more low-quality research.",
+    "shortDescription": "The Journal of Economic Perspectives' managing editor on what AI editing tools do well, what they miss, and the cost of cheap drafts.",
+    "category": "Commentary & Analysis",
+    "tags": [
+      "academic writing",
+      "publishing",
+      "peer review",
+      "economics profession"
+    ],
+    "featured": false,
+    "type": "article",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "gans-when-does-bitter-lesson-hold",
+    "title": "When Does AI's Bitter Lesson Hold? (NBER)",
+    "url": "https://www.nber.org/papers/w36172",
+    "author": "Joshua S. Gans",
+    "date": "2026-12",
+    "description": "Asks when Sutton's \"bitter lesson\", that built-in knowledge helps AI at first but later hinders it, actually applies. Expert rules work in ordinary contexts but can err in rare ones, where dropping the rule and learning the decision does better. Cheaper compute therefore retires those rules, but not knowledge that applies in every context. Firms may hold on too long because they only see the gain from dropping a rule once they drop it.",
+    "shortDescription": "A theory of when learned decisions should replace expert rules in AI systems, and why firms may be slow to drop those rules.",
+    "category": "Research Papers",
+    "tags": [
+      "economics of AI",
+      "theory",
+      "expert knowledge",
+      "learning"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
+  },
+  {
+    "id": "choi-hong-data-center-backlash",
+    "title": "Data-Center Backlash and Political Risk to the AI Build-Out (NBER)",
+    "url": "https://www.nber.org/papers/w36180",
+    "author": "Junho Choi, Harrison Hong",
+    "date": "2026-12",
+    "description": "Studies local opposition to data centers as a political risk to AI investment. Where county boards decide land use, members in counties with data-center proposals were 24–38 percentage points less likely to seek re-election or lost primary votes in 2026. Boards facing voters adopted moratoria eleven times as often as others that year, and the stocks of developers building in moratorium counties underperform.",
+    "shortDescription": "Evidence that data-center proposals cost county board members politically, prompting moratoria and weighing on developers' stocks.",
+    "category": "Research Papers",
+    "tags": [
+      "data centers",
+      "political economy",
+      "AI investment",
+      "asset pricing"
+    ],
+    "featured": false,
+    "type": "paper",
+    "internal": false,
+    "highlight": false
   }
 ]
